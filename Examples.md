@@ -11,12 +11,14 @@ The [`Demonstration` class](https://github.com/payne911/PieMenu/blob/master/src/
 ---
 
 
-## [Permanent](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/individuals/Permanent.java) _(WIP)_
+## [Permanent](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/individuals/Permanent.java)
 This menu remains displayed until you want it gone. It restricts the detection of interactions to the radius of the Widget itself: clicking outside of it will not affect its state.
 
 To get it to feel a bit more integrated in the window, only a half-circle is drawn at the edge of the screen, rather than floating in the middle of nowhere.
 
 It has an initially selected item, and will always keep displaying whatever selection the user has made (the item remains highlighted).
+
+![permanent](https://raw.githubusercontent.com/payne911/PieMenu/master/media/permanent.gif)
 
 
 ## [Click-toggle](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/individuals/ClickToggle.java)
@@ -29,7 +31,7 @@ When the Widget is revealed to the user, his last-selected item will not be high
 ![click_toggle](https://raw.githubusercontent.com/payne911/PieMenu/master/media/click_toggle.gif)
 
 
-## [Click-drag](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/individuals/ClickDrag.java) _(WIP)_
+## [Click-drag](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/individuals/ClickDrag.java)
 This menu overrides the default selection button to be the right-click. It is also set to be displayed when the user does a right-click. This specific setup gives us **one of the most efficient context menu there is**: the user presses the right-click, **does not release it**, and simply drags/moves the mouse in the direction of the desired item. **It is the act of releasing the click which actually selects the item.** _This is a fundamental principal of how circular context menu may work._
 
 There are no restrictions applied to the range of detection of the input click of the user (left-click!): no matter how far the user clicks, the Widget will deduct and select the desired item.
@@ -37,6 +39,8 @@ There are no restrictions applied to the range of detection of the input click o
 The Widget registered a `HighlightChangeListener` and thus allows immediate feedback to the user whenever the currently highlighted item is changed (and thus no actual selection is required for that to happen).
 
 Whenever the Widget appears on the screen, it will still show the last selected item as highlighted.
+
+![click_drag](https://raw.githubusercontent.com/payne911/PieMenu/master/media/click_drag.gif)
 
 
 ## [Button-toggle](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/individuals/ButtonToggle.java)
@@ -47,9 +51,11 @@ Radial Groups are used to display its children Actors in a circular fashion. **T
 ![button_toggle](https://raw.githubusercontent.com/payne911/PieMenu/master/media/button_toggle.gif)
 
 
-## [Button-bound](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/individuals/ButtonBound.java) _(WIP)_
+## [Button-bound](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/individuals/ButtonBound.java)
 This menu is "attached" to a TextButton. As soon as the user clicks the button, he is presented with the Pie Menu and can quickly select a choice among the presented items. To do so, the user **must not release** its left-click, and simply drags/moves the mouse in the direction of the desired item. **It is the act of releasing the click which actually selects the item.** _This is a fundamental principal of how circular context menu may work._
 
 Upon release, the TextButton changes its text to reflect the user's selection.
 
 When the user summons the Widget again, it will not be highlighting his last-selected item.
+
+![button_bound](https://raw.githubusercontent.com/payne911/PieMenu/master/media/button_bound.gif)
