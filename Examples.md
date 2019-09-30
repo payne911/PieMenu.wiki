@@ -36,7 +36,7 @@ Whenever the Widget appears on the screen, it will still show the last selected 
 
 
 ## [Button-toggle](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/individuals/ButtonToggle.java)
-This is a simple Radial Group Widget, and not a Pie Menu. Its visibility is toggled by the pressing of a button.
+This is a simple [Radial Group Widget](https://github.com/payne911/PieMenu/wiki/Radial-Group-Widget), and not a Pie Menu. Its visibility is toggled by the pressing of a button.
 
 Radial Groups are used to display its children Actors in a circular fashion. **They are nothing more than containers**, and do not provide any other functionalities.
 
