@@ -1,5 +1,5 @@
 # Radial Group
-This library comes with a generic "Radial Group" widget class ([source code](https://github.com/payne911/PieMenu/blob/master/src/main/java/com/payne/games/piemenu/RadialGroup.java)) which `extends WidgetGroup` (the LibGDX class).
+This library comes with a generic `RadialGroup` class ([source code](https://github.com/payne911/PieMenu/blob/master/src/main/java/com/payne/games/piemenu/RadialGroup.java)) which `extends WidgetGroup` (the LibGDX class).
 
 It is meant to provide the most basic form of a **container** which would lay out its children Actors in a circular fashion, and nothing else.
 
