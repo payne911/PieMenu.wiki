@@ -35,6 +35,8 @@ There are no restrictions applied to the range of detection of the input click o
 
 When the Widget is revealed to the user, his last-selected item will not be highlighted.
 
+This is the only Widget which features images and drawables, but don't be fooled: all the widgets can do that.
+
 ![click_toggle](https://raw.githubusercontent.com/payne911/PieMenu/master/media/click_toggle.gif)
 
 
