@@ -1,6 +1,6 @@
 This page aims at helping users find out about the different ways they can affect the `PieMenu`'s behavior.
 
-For now I'll just lazily copy-paste the JavaDoc of the relevant part. However, among the things I would like to explain is the difference between having a set up a `highlightChangeListener` and having set `highlightIsSelection = true`.
+For now I'll just lazily copy-paste the JavaDoc of the relevant part. However, among the things I would like to explain is the difference between having a set up a `highlightChangeListener` and having set `highlightIsSelection = true`. I'll also talk about the default behavior.
 
 >
     /**
