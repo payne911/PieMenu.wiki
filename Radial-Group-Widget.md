@@ -1,0 +1,8 @@
+# Radial Group Widget
+This library comes with a generic "Radial Group" widget class which `extends WidgetGroup` (the LibGDX class).
+
+It is meant to provide the most basic form of a **container** which would lay out its children Actors in a circular fashion, and nothing else.
+
+The `PieMenu` implementation is a wrapper around that (i.e. `extends RadialGroup`) and aims at providing functionalities such as selection of the children.
+
+What you must understand is that you can let your imagination run loose with the `RadialGroup`: you can extend it to try to make whatever other Widget which requires things to be laid out in a radial fashion. For example, it would be nice if someone, some day, decided to make an `EllipticalGroup` which would `extends RadialGroup`. Or some other kind of wrapper like `PieMenu`.
