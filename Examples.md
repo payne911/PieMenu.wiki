@@ -8,6 +8,9 @@ Those examples are mostly there for you to get an idea of what is possible, and 
 
 The [`Demonstration` class](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/Demonstration.java) basically has more or less all those examples included in a single file. The controls are described in [the project's README](https://github.com/payne911/PieMenu/blob/master/README.md#controls).
 
+### Quick-links
+* [Permanent](#permanent)
+
 ---
 
 
