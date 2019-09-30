@@ -1,4 +1,4 @@
-# Radial Group Widget
+# Radial Group
 This library comes with a generic "Radial Group" widget class which `extends WidgetGroup` (the LibGDX class).
 
 It is meant to provide the most basic form of a **container** which would lay out its children Actors in a circular fashion, and nothing else.
