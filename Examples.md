@@ -4,6 +4,8 @@
 
 If you came here because you were interested in finding out how to code the most representational member of the circular context menu family, you should go check out [the click-drag example](https://github.com/payne911/PieMenu/wiki/Examples#click-drag).
 
+For a `RadialGroup` example, check out [the button-toggle example](https://github.com/payne911/PieMenu/wiki/Examples#button-toggle).
+
 Those examples are mostly there for you to get an idea of what is possible, and so that you can easily set yourself up by copying some code. The actual customization of the behavior and look of your Widget goes beyond what is demonstrated and you are encouraged to explore the multiple possibilities provided: you should adapt the Widget to *your* specific needs and requirements.
 
 ---
