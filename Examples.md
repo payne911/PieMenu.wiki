@@ -26,6 +26,8 @@ There are no restrictions applied to the range of detection of the input click o
 
 When the Widget is revealed to the user, his last-selected item will not be highlighted.
 
+![click_toggle](https://raw.githubusercontent.com/payne911/PieMenu/master/media/click_toggle.gif)
+
 
 ## [Click-drag](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/individuals/ClickDrag.java) _(WIP)_
 This menu overrides the default selection button to be the right-click. It is also set to be displayed when the user does a right-click. This specific setup gives us **one of the most efficient context menu there is**: the user presses the right-click, **does not release it**, and simply drags/moves the mouse in the direction of the desired item. **It is the act of releasing the click which actually selects the item.** _This is a fundamental principal of how circular context menu may work._
@@ -37,10 +39,12 @@ The Widget registered a `HighlightChangeListener` and thus allows immediate feed
 Whenever the Widget appears on the screen, it will still show the last selected item as highlighted.
 
 
-## [Button-toggle](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/individuals/ButtonToggle.java) _(WIP)_
+## [Button-toggle](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/individuals/ButtonToggle.java)
 This is a simple [Radial Group Widget](https://github.com/payne911/PieMenu/wiki/Radial-Group-Widget), and not a Pie Menu. Its visibility is toggled by the pressing of a button.
 
 Radial Groups are used to display its children Actors in a circular fashion. **They are nothing more than containers**, and do not provide any other functionalities.
+
+![button_toggle](https://raw.githubusercontent.com/payne911/PieMenu/master/media/button_toggle.gif)
 
 
 ## [Button-bound](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/individuals/ButtonBound.java) _(WIP)_
