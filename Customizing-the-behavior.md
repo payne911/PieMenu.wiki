@@ -48,7 +48,7 @@ Set to ``false`` only if you want the selection to happen when the user clicks a
 ### Selection button
 Determines which button must be used to interact with the Widget. It is the mouse button required to be used to begin and end the interaction (from ``touchDown`` to ``touchUp``).
 
-It's recommended to use LibGDX's ``Input.Buttons`` class to obtain the proper integer. Nonetheless, for your convenience, here is a table of the mapping:
+It's recommended to use libGDX's ``Input.Buttons`` class to obtain the proper integer. Nonetheless, for your convenience, here is a table of the mapping:
 
 | Mouse button | Integer |
 | ------------ |:-------:|
