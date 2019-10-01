@@ -1,1 +1,24 @@
 Welcome to the PieMenu wiki!
+
+# Table of Contents
+* **[Examples](https://github.com/payne911/PieMenu/wiki/Examples)** (with code)
+  * [Permanent](https://github.com/payne911/PieMenu/wiki/Examples#permanent)
+  * [Click-toggle](https://github.com/payne911/PieMenu/wiki/Examples#click-toggle)
+  * [Click-drag](https://github.com/payne911/PieMenu/wiki/Examples#click-drag)
+  * [Button-toggle](https://github.com/payne911/PieMenu/wiki/Examples#button-toggle)
+  * [Button-bound](https://github.com/payne911/PieMenu/wiki/Examples#button-bound)
+* **[Behavior customization](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior)**
+  * [Flags](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior#flags)
+    * **[Default behavior](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior#default-behavior)**
+    * [Highlight is selection](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior#highlight-is-selection)
+    * [Manual control of visibility](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior#manual-control-of-visibility)
+    * [Infinite selection range](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior#infinite-selection-range)
+    * [Selection button](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior#selection-button)
+  * [Listeners](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior#listeners)
+    * [Suggested Click Listener](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior#suggested-click-listener)
+    * [Change Listener](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior#change-listener)
+    * [Highlight Change Listener](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior#highlight-change-listener)
+* **[Style customization](https://github.com/payne911/PieMenu/wiki/Style-customization)**
+  * [RadialGroup](https://github.com/payne911/PieMenu/wiki/Style-customization#radialgroup)
+  * [PieMenu](https://github.com/payne911/PieMenu/wiki/Style-customization#piemenu)
+* [Radial Group Widget](https://github.com/payne911/PieMenu/wiki/Radial-Group-Widget)
