@@ -1,10 +1,13 @@
-Add the following line in your `html` module's ``GdxDefinition.gwt.xml``:
+In your root ``build.gradle``, make the following additions:
 
-```xml
-<inherits name="PieMenu"/>
+```groovy
+allprojects {
+
+    ext {
+        ...
+        shapedrawerVersion = '2.0.1' // add this line
+    }
 ```
-
-And ``api "com.github.payne911:PieMenu:$pieMenuVersion:sources"`` in your root `build.gradle`, as demonstrated below:
 
 ```groovy
 project(":html") {
@@ -15,7 +18,15 @@ project(":html") {
 
     dependencies {
         ...
-        api "com.github.payne911:PieMenu:$pieMenuVersion:sources"
+        implementation "space.earlygrey:shapedrawer:$shapedrawerVersion:sources" // add this line
+        api "com.github.payne911:PieMenu:$pieMenuVersion:sources" // add this line
     }
 }
+```
+
+Then add the following line in your `html` module's ``GdxDefinition.gwt.xml``:
+
+```xml
+<inherits name="space.earlygrey.shapedrawer"/>
+<inherits name="PieMenu"/>
 ```
