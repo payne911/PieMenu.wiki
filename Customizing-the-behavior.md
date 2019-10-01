@@ -115,11 +115,9 @@ In any case, here is the ``SuggestedClickListener`` in all of its glory:
 
 
 ### Change Listener
-This listener is called whenever a new child is selected by the user.
+This listener is called whenever a new child is selected by the user, or when the ``selectIndex(int)`` method is used.
 
-It is also triggered when using the ``selectIndex(int)`` method.
-
-Here is one to implement it:
+Here is how to implement it:
 
 ```java
         myPieMenu.addListener(new ChangeListener() {
