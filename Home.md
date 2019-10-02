@@ -11,6 +11,7 @@ Welcome to the PieMenu wiki!
   * [Flags](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior#flags)
     * **[Default behavior](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior#default-behavior)**
     * [Infinite selection range](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior#infinite-selection-range)
+    * [Default index](#default-index)
     * [Selection button](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior#selection-button)
   * [Listeners](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior#listeners)
     * [Suggested Click Listener](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior#suggested-click-listener)
