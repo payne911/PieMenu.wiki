@@ -8,8 +8,6 @@
 * **[Behavior customization](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior)**
   * [Flags](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior#flags)
     * **[Default behavior](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior#default-behavior)**
-    * [Highlight is selection](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior#highlight-is-selection)
-    * [Manual control of visibility](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior#manual-control-of-visibility)
     * [Infinite selection range](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior#infinite-selection-range)
     * [Selection button](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior#selection-button)
   * [Listeners](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior#listeners)
