@@ -18,12 +18,13 @@ Flags influence the behavior of the Widget. Use the provided setters to play wit
 If you decide not to use [the ``SuggestedClickListener``](#suggested-click-listener), some of those behaviors will not work as intended.
 
 
-### Default behavior and setters
+### Default behavior
 | Flag                         | Default value      | Setter                          |
-| ---------------------------- |:------------------:| -------------------------------:|
+| ---------------------------- | ------------------ | ------------------------------- |
 | Infinite selection range     | false              | ``setInfiniteSelectionRange``   |
 | Selection button             | Input.Buttons.LEFT | ``setSelectionButton``          |
 
+The PieMenu's default values make it so that the user will only be able to interact with it using a left-click button of the mouse within the boundaries of the sectors defined by the radii.
 
 ### Infinite selection range
 Determines whether or not selection should only happen if the mouse is within the radius of the widget.
