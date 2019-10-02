@@ -3,8 +3,6 @@ This page aims at helping users find out about the different ways they can affec
 ### Quick-links
 * [Flags](#flags)
   * **[Default behavior](#default-behavior)**
-  * [Highlight is selection](#highlight-is-selection)
-  * [Manual control of visibility](#manual-control-of-visibility)
   * [Infinite selection range](#infinite-selection-range)
   * [Selection button](#selection-button)
 * [Listeners](#listeners)
@@ -23,26 +21,14 @@ If you decide not to use [the ``SuggestedClickListener``](#suggested-click-liste
 ### Default behavior and setters
 | Flag                         | Default value      | Setter                          |
 | ---------------------------- |:------------------:| -------------------------------:|
-| Highlight is selection       | false              | ``setHighlightIsSelection``     |
-| Manual control of visibility | false              | ``setManualControlOfVisibility``|
-| Infinite selection range     | true               | ``setInfiniteSelectionRange``   |
+| Infinite selection range     | false              | ``setInfiniteSelectionRange``   |
 | Selection button             | Input.Buttons.LEFT | ``setSelectionButton``          |
-
-
-### Highlight is selection
-Set to ``true`` if you want [the ``ChangeListener.changed()``](#change-listener) method to be called every time the currently highlighted value changes. This will also cause the automatic selection of the item that was highlighted.
-
-[``HighlightChangeListener.onHighlightChange()``](#highlight-change-listener) is also provided as a "convenience interface" if you would prefer to keep selection separated from highlights in the callbacks.
-
-
-### Manual control of visibility
-Set to ``true`` if you want the Widget to stop controlling its visibility. You will be in charge of calling ``setVisible(boolean)`` whenever you want to influence its visibility.
 
 
 ### Infinite selection range
 Determines whether or not selection should only happen if the mouse is within the radius of the widget.
 
-Set to ``false`` only if you want the selection to happen when the user clicks and releases within the boundaries fixed via the style's ``radius`` and ``innerRadius`` variables.
+When set to ``false``, the selection of an item will happen only when the user clicks and releases within the boundaries fixed via the style's ``radius`` and ``innerRadius`` variables.
 
 
 ### Selection button
@@ -62,55 +48,57 @@ It's recommended to use libGDX's ``Input.Buttons`` class to obtain the proper in
 ## Listeners
 
 ### Suggested Click Listener
-The suggested ``ClickListener`` that comes with the ``PieMenu`` implementation of this library. You are not obligated to use it, but this one has been designed to work as is, for the most part.
+The suggested ``ClickListener`` that comes with the ``PieMenu`` implementation of this library. You are not obligated to use it, but this one has been designed to work as is, for the most part. It is usually attached to the ``PieMenu``: ``myPieMenu.addListener(new PieMenuSuggestedClickListener());``.
 
-It will generally be "attached" to an ``Actor`` on which a click would trigger the appearance of the Widget. It would be done this way: ``someActorInstance.addListener(myPieMenu.getSuggestedClickListener());``.
-
-However, if the behavior of the Widget isn't related to another ``Actor`` and behaves on its own accord, then you probably want to "attach" the listener on the Widget itself. It would be done this way: ``myPieMenu.addListener(myPieMenu.getSuggestedClickListener());``.
-
-In any case, here is the ``SuggestedClickListener`` in all of its glory:
+In any case, here is the ``PieMenuSuggestedClickListener `` in all of its glory:
 
 ```java
-    public class SuggestedClickListener extends ClickListener {
+public class PieMenuSuggestedClickListener extends ClickListener {
 
-        /**
-         * The suggested ClickListener that comes with the PieMenu. You are not
-         * obligated to use it, but this one has been designed to work as is, for
-         * the most part.
-         */
-        public SuggestedClickListener() {
-            setTapSquareSize(Integer.MAX_VALUE);
-        }
-
-        /**
-         * @param x x-coordinate in pixels, relative to the bottom left of the attached actor
-         * @param y y-coordinate in pixels, relative to the bottom left of the attached actor
-         */
-        @Override
-        public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
-            if(button != selectionButton)
-                return false;
-            if(!manualControlOfVisibility)
-                setVisible(true);
-            return true;
-        }
-
-        @Override
-        public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
-            if(button != selectionButton)
-                return;
-            selectChildRegionAtStage(event.getStageX(), event.getStageY());
-            if(!manualControlOfVisibility)
-                setVisible(false);
-            super.touchUp(event, x, y, pointer, button);
-        }
-
-        @Override
-        public void touchDragged(InputEvent event, float x, float y, int pointer) {
-            highlightChildRegionAtStage(event.getStageX(), event.getStageY());
-            super.touchDragged(event, x, y, pointer);
-        }
+    /**
+     * The suggested {@link ClickListener} that comes with the {@link PieMenu}.
+     * You are not obligated to use it, but this one has been designed to work
+     * as is, for the most part.
+     */
+    public PieMenuSuggestedClickListener() {
+        setTapSquareSize(Integer.MAX_VALUE);
     }
+
+    /**
+     * @param x x-coordinate in pixels, relative to the bottom left of the attached actor
+     * @param y y-coordinate in pixels, relative to the bottom left of the attached actor
+     */
+    @Override
+    public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
+        if(!(event.getListenerActor() instanceof PieMenu))
+            return false;
+        PieMenu pie = (PieMenu)event.getListenerActor();
+
+        return button == pie.getSelectionButton();
+    }
+
+    @Override
+    public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
+        if(!(event.getListenerActor() instanceof PieMenu))
+            return;
+        PieMenu pie = (PieMenu)event.getListenerActor();
+
+        if(button != pie.getSelectionButton())
+            return;
+        pie.selectChildRegionAtStage(event.getStageX(), event.getStageY()); // todo: just use highlighted instead of finding index again?
+        super.touchUp(event, x, y, pointer, button);
+    }
+
+    @Override
+    public void touchDragged(InputEvent event, float x, float y, int pointer) {
+        if(!(event.getListenerActor() instanceof PieMenu))
+            return;
+        PieMenu pie = (PieMenu)event.getListenerActor();
+
+        pie.highlightChildRegionAtStage(event.getStageX(), event.getStageY());
+        super.touchDragged(event, x, y, pointer);
+    }
+}
 ```
 
 
@@ -128,8 +116,6 @@ Here is how to implement it:
         });
 ```
 
-If [the ``Highlight is selection`` flag](#highlight-is-selection) is set to ``true``, then this listener is also called whenever the highlighted item is changed.
-
 
 ### Highlight Change Listener
 If [the ``ChangeListener``](#change-listener) wasn't enough, you can add this listener to be able to execute code every time the currently highlighted item changes.
@@ -139,8 +125,8 @@ Here is how you can implement one:
 ```java
         myPieMenu.setHighlightChangeListener(new PieMenu.HighlightChangeListener() {
             @Override
-            public void onHighlightChange() {
-                System.out.println("ChangeListener - newly highlighted index: " + myPieMenu.getHighlightedIndex());
+            public void onHighlightChange(int highlightedIndex) {
+                System.out.println("ChangeListener - newly highlighted index: " + highlightedIndex);
             }
         });
 ```
