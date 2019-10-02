@@ -4,6 +4,7 @@ This page aims at helping users find out about the different ways they can affec
 * [Flags](#flags)
   * **[Default behavior](#default-behavior)**
   * [Infinite selection range](#infinite-selection-range)
+  * [Default index](#default-index)
   * [Selection button](#selection-button)
 * [Listeners](#listeners)
   * [Suggested Click Listener](#suggested-click-listener) (for mouse movement)
@@ -22,14 +23,22 @@ If you decide not to use [the ``SuggestedClickListener``](#suggested-click-liste
 | Flag                         | Default value      | Setter                          |
 | ---------------------------- | ------------------ | ------------------------------- |
 | Infinite selection range     | false              | ``setInfiniteSelectionRange``   |
+| Default index                | -1                 | ``setDefaultIndex``             |
 | Selection button             | Input.Buttons.LEFT | ``setSelectionButton``          |
 
 The PieMenu's default values make it so that the user will only be able to interact with it using a left-click button of the mouse within the boundaries of the sectors defined by the radii.
+
 
 ### Infinite selection range
 Determines whether or not selection should only happen if the mouse is within the radius of the widget.
 
 When set to ``false``, the selection of an item will happen only when the user clicks and releases within the boundaries fixed via the style's ``radius`` and ``innerRadius`` variables.
+
+
+## Default index
+The index that is used as a fallback value whenever a processed user-input does not map to a valid child index value.
+
+This value can be negative, if you want nothing to be the default.
 
 
 ### Selection button
