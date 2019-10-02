@@ -23,7 +23,7 @@ This menu remains displayed until you want it gone. It restricts the detection o
 
 To get it to feel a bit more integrated in the window, only a half-circle is drawn at the edge of the screen, rather than floating in the middle of nowhere.
 
-It has an initially selected item, and will always keep displaying whatever selection the user has made (the item remains highlighted).
+It has a default value for whenever the user's mouse position doesn't correspond to a valid selection. Also, if the user's mouse focus isn't on the Widget, it will keep highlighting the currently selected item.
 
 ![permanent](https://raw.githubusercontent.com/payne911/PieMenu/master/media/permanent.gif)
 
