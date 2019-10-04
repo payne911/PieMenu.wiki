@@ -1,7 +1,7 @@
 If you are looking forward to helping this library grow, here is a list of Pull Requests you could send our way.
 
 ### Animations
-The current implementation is sloppy and involves a lot of duplicated code. Ideally, we would offer something similar to how libGDX's Dialog works, that is: animations done with [`Actions`](https://github.com/libgdx/libgdx/wiki/Actions).
+The current implementation is sloppy and involves a lot of duplicated code. Ideally, we would offer something similar to how [libGDX's `Dialog`](https://github.com/libgdx/libgdx/blob/master/gdx/src/com/badlogic/gdx/scenes/scene2d/ui/Dialog.java) works, that is: animations done with [`Actions`](https://github.com/libgdx/libgdx/wiki/Actions).
 
 ### EllipticalGroup
 Anyone trying to mess with, say, `setWidth()` without accordingly using `setHeight()`, will have problems because the widget assumes a round shape.
