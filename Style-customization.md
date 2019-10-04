@@ -1,10 +1,14 @@
 In this page, we will be looking at how you can customize the look of your Widget. The different attributes will be presented via their variable's name within the class the implements that (aka "the Style).
 
 ### Quick-links
+* [Infographic](#infographic)
 * [RadialGroup](#radialgroup)
 * [PieMenu](#piemenu)
 
 ---
+
+## Infographic
+*WIP.* An image that can be used as a reference for understanding more quickly what each variable relates to on a Widget.
 
 ## RadialGroup
 The `RadialGroupStyle` contains most of the visual characteristics of the Widgets this library enables you to create.
