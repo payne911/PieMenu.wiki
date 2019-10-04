@@ -4,7 +4,7 @@ If you came here because you were interested in finding out how to code the most
 
 For a `RadialGroup` example, check out [the button-toggle example](#button-toggle).
 
-Those examples are mostly there for you to get an idea of what is possible, and so that you can easily set yourself up by copying some code. The actual customization of the behavior and look of your Widget goes beyond what is demonstrated and you are encouraged to explore the multiple possibilities provided: you should adapt the Widget to *your* specific needs and requirements.
+Those examples are mostly there for you to get an idea of what is possible, and so that you can easily set yourself up by copying some code. **The actual customization of the behavior and look of your Widget goes beyond what is demonstrated here and you are encouraged to explore the multiple possibilities provided**: you should adapt the Widget to *your* specific needs and requirements.
 
 The [`Demonstration` class](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/Demonstration.java) basically has more or less all those examples included in a single file. The controls are described in [the project's README](https://github.com/payne911/PieMenu/blob/master/README.md#controls).
 
