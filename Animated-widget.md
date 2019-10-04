@@ -15,6 +15,10 @@ You can then call methods such as `transitionToOpening(float)` or `animateOpenin
 The `toggleVisibility(float)` method is also there to automatically transition from an opening to a closing animation and vice-versa.
 
 ## Warning
+### `setVisible(true)`
 `setVisible()` becomes a bit less intuitive with the current implementation. Because the animation classes use an internal value to keep track of how much of the total amount of degrees should be displayed, it is possible that if you call `setVisible(true)` you will not see the widget because its internal `currentAngle` variable's value will be `0`.
 
 You can easily get around that through calling `myMenu.setCurrentAngle(myMenu.getStyle().totalDegreesDrawn);`.
+
+### Drawable background
+As it is, the current implementation does not animate the background if it is a Drawable. However, that is the only variable of [the style](https://github.com/payne911/PieMenu/wiki/Style-customization) that isn't supported by the animation.
