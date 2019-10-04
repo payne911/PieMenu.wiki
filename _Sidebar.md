@@ -22,3 +22,4 @@
   * [PieMenu](https://github.com/payne911/PieMenu/wiki/Style-customization#piemenu)
 * [Radial Group Widget](https://github.com/payne911/PieMenu/wiki/Radial-Group-Widget)
 * [GWT integration](https://github.com/payne911/PieMenu/wiki/GWT-integration)
+* [Contributing](https://github.com/payne911/PieMenu/wiki/Contributing)
