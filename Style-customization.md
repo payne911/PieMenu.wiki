@@ -8,7 +8,9 @@ In this page, we will be looking at how you can customize the look of your Widge
 ---
 
 ## Infographic
-*WIP.* An image that can be used as a reference for understanding more quickly what each variable relates to on a Widget.
+An image (ugly) that can be used as a reference for understanding more quickly what each variable relates to on a Widget.
+
+![style_infographic](https://raw.githubusercontent.com/payne911/PieMenu/master/media/style_infographic.png)
 
 ## RadialGroup
 The `RadialGroupStyle` contains most of the visual characteristics of the Widgets this library enables you to create.
