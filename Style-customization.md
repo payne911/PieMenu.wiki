@@ -1,4 +1,4 @@
-In this page, we will be looking at how you can customize the look of your Widget. The different attributes will be presented via their variable's name within the class the implements that (aka "the Style).
+In this page, we will be looking at how you can customize the look of your Widget. The different attributes will be presented via their variable's name within the class the implements them (aka "the Style).
 
 ### Quick-links
 * [Infographic](#infographic)
