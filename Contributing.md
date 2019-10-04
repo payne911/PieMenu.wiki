@@ -1,0 +1,16 @@
+If you are looking forward to helping this library grow, here is a list of Pull Requests you could send our way.
+
+### Animations
+The current implementation is sloppy and involves a lot of duplicated code. Ideally, we would offer something similar to how libGDX's Dialog works, that is: animations done with [`Actions`](https://github.com/libgdx/libgdx/wiki/Actions).
+
+### EllipticalGroup
+Anyone trying to mess with, say, `setWidth()` without accordingly using `setHeight()`, will have problems because the widget assumes a round shape.
+
+### `setScale()`
+The operation should possibly be overriden so as to be able to properly apply it to the widget. As it is, only the contained Actors are being scaled.
+
+### `ShapeDrawer` independent
+`ShapeDrawer` is being used to reduce the amount of flushes and thus improve performance. Nonetheless, it would be great if a version that simply uses libGDX's `ShapeRender` would be out there for the people that do not want to rely on too many libraries.
+
+### Stand-alone library
+It is possible to even abstract this library from libGDX's `scene2d` itself. As long as people don't add Actors or a Drawable background, everything can be done with only a `ShapeRenderer`: maybe some people don't want to have to bother with the libGDX's `Stage`.
