@@ -19,6 +19,7 @@ Welcome to the PieMenu wiki!
     * [Change Listener](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior#change-listener)
     * [Highlight Change Listener](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior#highlight-change-listener)
 * **[Style customization](https://github.com/payne911/PieMenu/wiki/Style-customization)**
+  * [Infographic](https://github.com/payne911/PieMenu/wiki/Style-customization#infographic)
   * [RadialGroup](https://github.com/payne911/PieMenu/wiki/Style-customization#radialgroup)
   * [PieMenu](https://github.com/payne911/PieMenu/wiki/Style-customization#piemenu)
 * [Radial Group Widget](https://github.com/payne911/PieMenu/wiki/Radial-Group-Widget)
