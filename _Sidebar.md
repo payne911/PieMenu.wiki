@@ -5,6 +5,7 @@
   * [Click-drag](https://github.com/payne911/PieMenu/wiki/Examples#click-drag)
   * [Button-toggle](https://github.com/payne911/PieMenu/wiki/Examples#button-toggle)
   * [Button-bound](https://github.com/payne911/PieMenu/wiki/Examples#button-bound)
+* [Animated widget](https://github.com/payne911/PieMenu/wiki/Animated-widget)
 * **[Behavior customization](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior)**
   * [Flags](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior#flags)
     * **[Default behavior](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior#default-behavior)**
