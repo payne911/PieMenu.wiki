@@ -57,6 +57,8 @@ This is a simple [Radial Group Widget](https://github.com/payne911/PieMenu/wiki/
 
 Radial Groups are used to display its children Actors in a circular fashion. **They are nothing more than containers**, and do not provide any other functionalities.
 
+This widget presents [the Animated form](https://github.com/payne911/PieMenu/wiki/Animated-widget) of the RadialGroup.
+
 ![button_toggle](https://raw.githubusercontent.com/payne911/PieMenu/master/media/button_toggle.gif)
 
 
@@ -66,5 +68,7 @@ This menu is "attached" to a TextButton. As soon as the user clicks the button, 
 Upon release, the TextButton changes its text to reflect the user's selection.
 
 When the user summons the Widget again, it will not be highlighting his last-selected item.
+
+This widget presents [the Animated form](https://github.com/payne911/PieMenu/wiki/Animated-widget) of the PieMenu.
 
 ![button_bound](https://raw.githubusercontent.com/payne911/PieMenu/master/media/button_bound.gif)
