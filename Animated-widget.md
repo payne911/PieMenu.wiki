@@ -2,6 +2,11 @@ A very basic "folding/unfolding" animation has been integrated. It was introduce
 
 As it is, it is probable that future versions will change the way they are implemented, hence them being marked as `@Deprecated`. They have been released this early in the production process just so that people have easy access to a working-out-of-the-box functionality.
 
+## Demo
+[This example](https://github.com/payne911/PieMenu/wiki/Examples#button-toggle) (with code) is a good demonstration of what the animation looks like and how it can be used.
+
+![button_toggle](https://raw.githubusercontent.com/payne911/PieMenu/master/media/button_toggle.gif)
+
 ## Animating your menus
 Any `RadialGroup` or `PieMenu` can be quickly changed into its Animated version: just change the declaration line such as `PieMenu myMenu = new PieMenu(...);` to `AnimatedPieMenu myMenu = new AnimatedPieMenu(...);`.
 
