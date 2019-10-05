@@ -118,12 +118,12 @@ This listener is called whenever a new child is selected by the user, or when th
 Here is how to implement it:
 
 ```java
-        myPieMenu.addListener(new ChangeListener() {
-            @Override
-            public void changed(ChangeEvent event, Actor actor) {
-                System.out.println("ChangeListener - newly selected index: " + myPieMenu.getSelectedIndex());
-            }
-        });
+myPieMenu.addListener(new ChangeListener() {
+    @Override
+    public void changed(ChangeEvent event, Actor actor) {
+        System.out.println("ChangeListener - newly selected index: " + myPieMenu.getSelectedIndex());
+    }
+});
 ```
 
 
@@ -133,10 +133,10 @@ If [the ``ChangeListener``](#change-listener) wasn't enough, you can add this li
 Here is how you can implement one:
 
 ```java
-        myPieMenu.setHighlightChangeListener(new PieMenu.HighlightChangeListener() {
-            @Override
-            public void onHighlightChange(int highlightedIndex) {
-                System.out.println("ChangeListener - newly highlighted index: " + highlightedIndex);
-            }
-        });
+myPieMenu.setHighlightChangeListener(new PieMenu.HighlightChangeListener() {
+    @Override
+    public void onHighlightChange(int highlightedIndex) {
+        System.out.println("ChangeListener - newly highlighted index: " + highlightedIndex);
+    }
+});
 ```
