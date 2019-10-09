@@ -1,5 +1,6 @@
 # Table of Contents
 * **[Examples](https://github.com/payne911/PieMenu/wiki/Examples)** (with code)
+  * [Custom-animated](https://github.com/payne911/PieMenu/wiki/Examples#custom-animated)
   * [Permanent](https://github.com/payne911/PieMenu/wiki/Examples#permanent)
   * [Click-toggle](https://github.com/payne911/PieMenu/wiki/Examples#click-toggle)
   * [Click-drag](https://github.com/payne911/PieMenu/wiki/Examples#click-drag)
