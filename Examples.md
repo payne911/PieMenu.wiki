@@ -9,6 +9,7 @@ Those examples are mostly there for you to get an idea of what is possible, and 
 The [`Demonstration` class](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/Demonstration.java) basically has more or less all those examples included in a single file. The controls are described in [the project's README](https://github.com/payne911/PieMenu/blob/master/README.md#controls).
 
 ### Quick-links
+* [Custom-animated](#custom-animated)
 * [Permanent](#permanent)
 * [Click-toggle](#click-toggle)
 * [Click-drag](#click-drag)
@@ -16,6 +17,14 @@ The [`Demonstration` class](https://github.com/payne911/PieMenu/blob/master/src/
 * [Button-bound](#button-bound)
 
 ---
+
+
+## [Custom-animated](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/individuals/CustomAnimation.java)
+This menu's goal is to demonstrate how to stray away from the general formula and go ahead with a more customized animation. It has no `innerRadius` and, instead, places its components closer to the edge by overriding the appropriate method.
+
+It does not use `infiniteRange` and has no `defaultIndex`. It would probably look nice as a simple `RadialGroup` widget, but it's interesting to see just how well the `PieMenu` functionalities still work despite changing the style's values in real-time.
+
+![custom_animation](https://github.com/payne911/PieMenu/blob/master/media/custom_animation.gif?raw=true)
 
 
 ## [Permanent](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/individuals/Permanent.java)
