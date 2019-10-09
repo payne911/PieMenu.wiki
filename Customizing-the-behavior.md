@@ -133,7 +133,7 @@ If [the ``ChangeListener``](#change-listener) wasn't enough, you can add this li
 Here is how you can implement one:
 
 ```java
-myPieMenu.setHighlightChangeListener(new PieMenu.HighlightChangeListener() {
+myPieMenu.addListener(new PieMenu.HighlightChangeListener() {
     @Override
     public void onHighlightChange(int highlightedIndex) {
         System.out.println("ChangeListener - newly highlighted index: " + highlightedIndex);
