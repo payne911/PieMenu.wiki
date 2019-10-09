@@ -35,7 +35,7 @@ Determines whether or not selection should only happen if the mouse is within th
 When set to ``false``, the selection of an item will happen only when the user clicks and releases within the boundaries fixed via the style's ``radius`` and ``innerRadius`` variables.
 
 
-## Default index
+### Default index
 The index that is used as a fallback value whenever a processed user-input does not map to a valid child index value.
 
 This value can be negative, if you want nothing to be the default.
