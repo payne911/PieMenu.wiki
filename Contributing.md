@@ -9,8 +9,11 @@ The `HighlightChangeListener` has the potential of instantiating a lot of `Highl
 ### EllipticalGroup
 Anyone trying to mess with, say, `setWidth()` without accordingly using `setHeight()`, will have problems because the widget assumes a round shape.
 
-### `setScale()`
+### Scaling: `setScale()`
 The operation should possibly be overriden so as to be able to properly apply it to the widget. As it is, only the contained Actors are being scaled.
+
+### Rotation: `rotateBy()`
+The rotation operations are mostly trivial to implement, except for when they are applied on the contained Actors because those will rotate around the bottom-left point of the widget, rather than its center.
 
 ### `ShapeDrawer` independent
 `ShapeDrawer` is being used to reduce the amount of flushes and thus improve performance. Nonetheless, it would be great if a version that simply uses libGDX's `ShapeRender` would be out there for the people that do not want to rely on too many libraries.
