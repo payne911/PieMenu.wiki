@@ -6,6 +6,8 @@
   * [Button-toggle](https://github.com/payne911/PieMenu/wiki/Examples#button-toggle)
   * [Button-bound](https://github.com/payne911/PieMenu/wiki/Examples#button-bound)
 * [Animated widget](https://github.com/payne911/PieMenu/wiki/Animated-widget)
+  * [Custom](https://github.com/payne911/PieMenu/wiki/Animated-widget#custom)
+  * [Integrated](https://github.com/payne911/PieMenu/wiki/Animated-widget#integrated)
 * **[Behavior customization](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior)**
   * [Flags](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior#flags)
     * **[Default behavior](https://github.com/payne911/PieMenu/wiki/Customizing-the-behavior#default-behavior)**
