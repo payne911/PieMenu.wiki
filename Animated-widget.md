@@ -1,5 +1,7 @@
 This page talks about the two different approaches: the [integrated](#integrated) way, or the [custom](#custom) way.
 
+In any case, if you change the values of [the style](https://github.com/payne911/PieMenu/wiki/Style-customization), **do not forget to call ``myWidget.setStyle(myWidget.getStyle())`` after your modifications.** This will verify that the entered values are correct and will properly redraw the Widget.
+
 ### Quick-links
 * [Custom](#custom)
 * [Integrated](#integrated)
@@ -15,7 +17,7 @@ You can let your creativity run loose with the way the widgets have been made.
 
 ![custom_animation](https://github.com/payne911/PieMenu/blob/master/media/custom_animation.gif?raw=true)
 
-[This example](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/individuals/CustomAnimation.java#L21) (shown animated right above) is a good demonstration of how you can modify in real-time the values of [the style of your widgets](https://github.com/payne911/PieMenu/wiki/Style-customization): **just do not forget to call ``myWidget.setStyle(myWidget.getStyle())`` after your modifications.**
+[This example](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/individuals/CustomAnimation.java#L21) (shown animated right above) is a good demonstration of how you can modify in real-time the values of your Widget.
 
 
 # Integrated
