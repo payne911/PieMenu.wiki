@@ -9,6 +9,7 @@ Please take note that a `RadialGroup` widget would only be concerned by the thin
   * [Style](#style)
     * [Radial Group Style](#radial-group-style)
     * [Pie Menu Style](#pie-menu-style)
+  * [Anonymous class](#anonymous-class)
 * [Pie Menu Behavior](#pie-menu-behavior)
   * [Flags](#flags)
     * **[Default behavior](#default-behavior)**
@@ -18,34 +19,34 @@ Please take note that a `RadialGroup` widget would only be concerned by the thin
   * **[Listeners](#listeners)**
     * [Default Click Listener](#default-click-listener) (for mouse interaction)
     * [Change Listener](#change-listener) (for selection callback)
-    * [Additional Change Listener](#additional-change-listener)
+    * [Additional callbacks](#additional-callbacks)
       * [Highlight Change Listener](#highlight-change-listener)
       * [Hover Change Listener](#hover-change-listener)
   * [Indices](#indices)
-    * [Selected Index](#selected-index)
-    * [Highlighted Index](#highlighted-index)
-    * [Hovered Index](#hovered-index)
 
 ---
 
 ## Infographic
-An (ugly) image that can be used as a reference for understanding more quickly what some variables relate to on a Widget.
+An (ugly) image that can be used as a reference for understanding more quickly what some variables relate to on a widget.
 
 ![style_infographic](https://raw.githubusercontent.com/payne911/PieMenu/master/media/style_infographic.png)
 
 
+
+
 ## Appearance
-Anything that changes the way the Widget is visually represented to the user appears in this section.
+Anything that changes the way the widget is visually represented to the user appears in this section.
+
 
 ### Main attributes
-The main attributes are set within the constructors of your Widget. Setters are also available so that you can modify those values whenever you want. They are attributes of the ``RadialGroup`` class and determine the spatial properties of the widget such as how big it is and many degrees it spans.
+The main attributes are set within the constructors of your widget. Setters are also available so that you can modify those values whenever you want. They are attributes of the ``RadialGroup`` class and determine the spatial properties of the widget such as how big it is and many degrees it spans.
 
 The order of the variables in the following table is the order used by the constructors of this library.
 
 | Variable's name | Type | Comment | Description |
 | --------------- | ---- | ------- | ----------- |
-| **radius** | float | **Required.** | The radius that defines how big the Widget will be. It must be bigger than 1. |
-| innerRadius | float | Optional. | If provided, the `childRegionColor` will only fill the region defined between the `radius` and this value. A hole will be left into the middle of the Widget, like a doughnut, and if a `background` or a `backgroundColor` was provided, it will be visible in the middle. Actors inserted into the Widget are placed in the middle between the `innerRadius` and the `radius`. |
+| **radius** | float | **Required.** | The radius that defines how big the widget will be. It must be bigger than 1. |
+| innerRadius | float | Optional. | If provided, the `childRegionColor` will only fill the region defined between the `radius` and this value. A hole will be left into the middle of the widget, like a doughnut, and if a `background` or a `backgroundColor` was provided, it will be visible in the middle. Actors inserted into the widget are placed in the middle between the `innerRadius` and the `radius`. |
 | startDegreesOffset | float | Optional. | Considers that angles start at 0 along the x-axis and increment up to 360 in a counter-clockwise fashion. Defines how far from that origin the `totalDegreesDrawn` will be drawn. For example, if `startDegreesOffset = 90` and `totalDegreesDrawn = 180`, you would obtain the left half of a circle. All the children would be spread within that half-circle evenly. |
 | **totalDegreesDrawn** | float | **Required.** | If not defined, will be initialized to 360 by default. Determines the total amount of degrees into which the contained Actors will be spread. For example, if `startDegreesOffset = 0` and `totalDegreesDrawn = 180`, you would obtain the top half of a circle. |
 
@@ -54,6 +55,7 @@ Thus, the widget presented in [the infographic section](#infographic) would be i
 ```java
 PieMenu myPieMenu = new PieMenu(myShapeDrawer, myPieMenuStyle, 130, 50, 180, 320); 
 ```
+
 
 ### Style
 The ``Style`` is used to set up a "Skin" or "Theme" for your widget. The different attributes will be presented via their variable's name within the class that implements them.
@@ -65,19 +67,21 @@ myWidget.getStyle().radius = 100;
 myWidget.setStyle(myWidget.getStyle());
 ```
 
+
 #### Radial Group Style
-The `RadialGroupStyle` contains most of the visual characteristics of the Widgets this library enables you to manipulate.
+The `RadialGroupStyle` contains most of the visual characteristics of the widgets this library enables you to manipulate.
 
 | Variable's name | Type | Comment | Description |
 | --------------- | ---- | ------- | ----------- |
-| background | Drawable | Recommended. Optional. | A background that will be drawn behind everything else within the Widget. Be mindful of the fact that this is unaffected by any of the other variables: it will be resized to fit in the whole region that represents the position, width and height of the widget. |
+| background | Drawable | Recommended. Optional. | A background that will be drawn behind everything else within the widget. Be mindful of the fact that this is unaffected by any of the other variables: it will be resized to fit in the whole region that represents the position, width and height of the widget. |
 | backgroundColor | Color | Optional. | A background color that, if provided, will be drawn over the background image and below everything else. It mostly acts as a quick set up option if you do not have an image for you background. |
 | separatorColor | Color | Recommended. Optional. | The color used by the separating lines between each item. It is recommended mostly for the case where you are not defining an `alternateChildRegionColor`. If you do not define a `separatorWidth` along with this value, no lines will be visible. |
 | childRegionColor | Color | Recommended. Optional. | The color used to fill the "pie sectors" of each item. Consider using a fairly low alpha value if you are providing a `background` Drawable. |
 | alternateChildRegionColor | Color | Optional. | If this color is set, the "pie sectors" will alternate between the `childRegionColor` and this one so that their defining region is more easily distinguished. |
-| circumferenceColor | Color | Optional. | The color used for the line that defines the circumference of the Widget. If the Widget is not a complete a circle, this will only be applied along the partial circumference. If you have set a non-zero `innerRadius` value, this will also apply to the "inner radius" of your Widget. If you do not define a `circumferenceWidth` along with this value, no circumference will be visible. |
+| circumferenceColor | Color | Optional. | The color used for the line that defines the circumference of the widget. If the widget is not a complete a circle, this will only be applied along the partial circumference. If you have set a non-zero `innerRadius` value, this will also apply to the "inner radius" of your widget. If you do not define a `circumferenceWidth` along with this value, no circumference will be visible. |
 | separatorWidth | float | Recommended. Optional. | Determines how wide the lines that separate each region will be. If no `separatorColor` was provided along with this value, no lines will be drawn. |
 | circumferenceWidth | float | Optional. | Determines how wide the circumference line will be. If no `circumferenceColor` was provided along with this value, no circumference will be drawn. |
+
 
 #### Pie Menu Style
 The `PieMenuStyle` extends the `RadialGroupStyle`: this means that everything that was described in [the Radial Group Style section](#radial-group-style) also applies here.
@@ -92,39 +96,106 @@ The `PieMenuStyle` extends the `RadialGroupStyle`: this means that everything th
 Please note that, by default, if the `highlightedIndex` and the `selectedIndex` are the same, then the `selectedChildRegionColor` is applied. If you don't know what those indices are, check out [the indices section](#indices).
 
 
+### Anonymous class
+A few methods could be interesting to ``@Override`` during the instantiation of a widget:
+
+| Method's signature | Default | Description | Comment |
+| ------------------ | ------- | ----------- | ------- |
+| ``float getActorDistanceFromCenter(Actor actor)`` | (radius+innerRadius)/2 | Determines how far from the center of the widget a child should be. | **Do not** position the Actor directly in this method: that is handled internally. Just return the desired distance from the center. |
+| ``void adjustActorSize(Actor actor, float degreesPerChild, float actorDistanceFromCenter)`` | *None* | Used to change the size of an Actor according to certain rules. | **Do nott forget to actually call ``setSize()`` on the Actor**, else nothing will happen. Also, look into ``getEstimatedRadiusAt()`` to help you with this one. Generally, you'll call this on any kind of image (for example) that you would want to fit inside its own region of the widget. |
+| ``Color getColor(int index)`` | Uses the ``Style`` to find which ``Color`` to use according to basic rules. | Determines the color of the region in which resides the Actor designated by the ``index`` parameter. | **Do not** set the color of the ``ShapeDrawer`` in there: that is handled internally. Just return the desired ``Color``. If you are using a ``Style``, be careful with what you do in here because it will end up messing with it. |
+| ``void act(float delta)`` | *None* | This is called automatically every time ``stage.act()`` is called in the ``render()`` method of your game (those are ``libGDX`` terms). | It is the perfect place to define a custom animation or any type of evolution through time. |
+
+
+If you aren't familiar with the concept of ``anonymous class``, just look at this example to get a better feel of how it's done:
+
+```java
+float time;
+final float BASE_RADIUS = 180;
+
+RadialGroup myRad = new RadialGroup(myShapeDrawer, myStyle, BASE_RADIUS) {
+
+    @Override
+    public float getActorDistanceFromCenter(Actor actor) {
+
+        /* We want the Actors to be placed closer to the edge than the default value. */
+        return getAmountOfChildren() > 1
+                ? getRadius() - getChild(0).getWidth()
+                : 0;
+    }
+
+    @Override
+    public void act(float delta) {
+        super.act(delta);
+
+        /* A custom animation! */
+        time += delta*5;
+        myRad.setStartDegreesOffset((time * 10) % 360);
+        myRad.setRadius(MathUtils.sin(time) * 20 + BASE_RADIUS);
+        myRad.centerOnScreen();
+    }
+
+    @Override
+    public void adjustActorSize(Actor actor, float degreesPerChild, float actorDistanceFromCenter) {
+
+        /* Images will appear at their full-size: you most probably want to change that! */
+        if(actor instanceof Image) {
+            float size = getEstimatedRadiusAt(degreesPerChild, actorDistanceFromCenter);
+            size *= 1.26f; // adjusting the returned value to our likes
+            actor.setSize(size, size);
+        }
+    }
+
+    @Override
+    public Color getColor(int index) {
+        Color fader = super.getColor(index);
+
+        /* Let's add some fading alpha-gradient! */
+        return new Color(fader.r, fader.g, fader.b, fader.a/index);
+    }
+};
+```
+
+Keep in mind that you do **not** need to override any of those: they are only there for your own convenience and creativity's sake.
+
+
 ## Pie Menu Behavior
 The `PieMenu` is a wonderful beast which acts as a wrapper around the `RadialGroup`'s basic functionalities: it provides the programmer with an easy way to interact with the widget. This section will talk about how you can customize the behavior of your `PieMenu`.
 
-### Flags
-Flags influence the behavior of the Widget. Use the provided setters to play with them.
 
-If you decide not to use [the ``SuggestedClickListener``](#suggested-click-listener), some of those behaviors will not work as intended.
+### Flags
+Flags influence the behavior of the widget in major ways. Use the provided setters to play with them.
+
+If you decide not to use [the (default) ``PieMenuClickListener``](#default-click-listener), be aware that the `Selection button` behavior will have to be reintroduced (it's very easy: just take a look at the code of the default listener).
 
 
 #### Default behavior
-| Flag                         | Default value      | Setter                          |
-| ---------------------------- | ------------------ | ------------------------------- |
-| Infinite selection range     | false              | ``setInfiniteSelectionRange``   |
-| Default index                | -1                 | ``setDefaultIndex``             |
-| Selection button             | Input.Buttons.LEFT | ``setSelectionButton``          |
+| Flag                         | Default value        | Setter                          |
+| ---------------------------- | -------------------- | ------------------------------- |
+| Infinite selection range     | false                | ``setInfiniteSelectionRange``   |
+| Default index                | -1                   | ``setDefaultIndex``             |
+| Selection button             | Input.Buttons.LEFT   | ``setSelectionButton``          |
+| Pie Menu Listener            | PieMenuClickListener | ``setPieMenuListener``          |
 
-The PieMenu's default values make it so that the user will only be able to interact with it using a left-click button of the mouse within the boundaries of the sectors defined by the radii.
+To summarize: the default values make it so that the user will only be able to interact with a standard ``PieMenu`` using a left-click button of the mouse (or a simple touch of the finger on a mobile phone) within the boundaries of the sectors defined by [the radii](#main-attributes).
 
 
 #### Infinite selection range
-Determines whether or not selection should only happen if the mouse is within the radius of the widget.
+Determines whether or not selection should only happen if the mouse is within [the radii](#main-attributes) of the widget.
 
-When set to ``false``, the selection of an item will happen only when the user clicks and releases within the boundaries fixed via the style's ``radius`` and ``innerRadius`` variables.
+When set to ``false``, the selection of an item will happen only when the user clicks and releases within the boundaries fixed by the ``radius`` and ``innerRadius`` variables.
 
 
 #### Default index
-The index that is used as a fallback value whenever a processed user-input does not map to a valid child index value.
+The index that is used as a fallback value whenever a processed user-input does not map to a [valid child index value](#indices).
 
-This value can be negative, if you want nothing to be the default.
+This value can be negative, if you want nothing to be the default (which is already the default behavior).
+
+Using its setter (``setDefaultIndex``) will trigger [the ``Listener`` associated with the selection-change](#change-listener), but only if the [``selectedIndex``](#indices) was not a valid index.
 
 
 #### Selection button
-Determines which button must be used to interact with the Widget. It is the mouse button required to be used to begin and end the interaction (from ``touchDown`` to ``touchUp``).
+Determines which button must be used to interact with the widget. It is the mouse button required to be used to begin and end the interaction (from ``touchDown`` to ``touchUp``).
 
 It's recommended to use libGDX's ``Input.Buttons`` class to obtain the proper integer. Nonetheless, for your convenience, here is a table of the mapping:
 
@@ -137,36 +208,50 @@ It's recommended to use libGDX's ``Input.Buttons`` class to obtain the proper in
 | FORWARD      | 4       |
 
 
+#### Pie Menu Listener
+Jump to [the default click listener section](#default-click-listener) to learn more.
+
+
+
 ### Listeners
+``Listeners`` are an integral part of what makes the ``PieMenu`` what it is: they define the sequence of operations to be executed based on user's interactions and inputs.
 
-#### Suggested Click Listener
-The suggested ``ClickListener`` that comes with the ``PieMenu`` implementation of this library. You are not obligated to use it, but this one has been designed to work as is, for the most part. It is usually attached to the ``PieMenu``: ``myPieMenu.addListener(new PieMenuSuggestedClickListener());``.
-
-In any case, here is the ``PieMenuSuggestedClickListener `` in all of its glory:
+#### Default Click Listener
+The ``PieMenuClickListener`` is added to the widget by default when it is instantiated. You are not obligated to use it, but it has been designed to work "as is", for the most part. If you ever want to change that, the following line should be used and takes care of removing the default listener and replacing it with your own:
 
 ```java
-public class PieMenuSuggestedClickListener extends ClickListener {
+myPieMenu.setPieMenuListener(new MyOwnAmazingInputListener());
+```
 
-    /**
-     * The suggested {@link ClickListener} that comes with the {@link PieMenu}.
-     * You are not obligated to use it, but this one has been designed to work
-     * as is, for the most part.
-     */
-    public PieMenuSuggestedClickListener() {
+In any case, here is the code of the ``PieMenuClickListener `` in all of its glory. Feel free to reuse any part of it within your own implementations:
+
+```java
+public static class PieMenuClickListener extends ClickListener {
+
+    public PieMenuClickListener() {
         setTapSquareSize(Integer.MAX_VALUE);
     }
 
-    /**
-     * @param x x-coordinate in pixels, relative to the bottom left of the attached actor
-     * @param y y-coordinate in pixels, relative to the bottom left of the attached actor
-     */
     @Override
     public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
         if(!(event.getListenerActor() instanceof PieMenu))
             return false;
         PieMenu pie = (PieMenu)event.getListenerActor();
 
-        return button == pie.getSelectionButton();
+        boolean accepted = (button == pie.getSelectionButton());
+        if(accepted)
+            pie.highlightChildRegionAtStage(event.getStageX(), event.getStageY());
+        return accepted;
+    }
+
+    @Override
+    public void touchDragged(InputEvent event, float x, float y, int pointer) {
+        if(!(event.getListenerActor() instanceof PieMenu))
+            return;
+        PieMenu pie = (PieMenu)event.getListenerActor();
+
+        pie.highlightChildRegionAtStage(event.getStageX(), event.getStageY());
+        super.touchDragged(event, x, y, pointer);
     }
 
     @Override
@@ -182,20 +267,32 @@ public class PieMenuSuggestedClickListener extends ClickListener {
     }
 
     @Override
-    public void touchDragged(InputEvent event, float x, float y, int pointer) {
+    public boolean mouseMoved(InputEvent event, float x, float y) {
+        if(!(event.getListenerActor() instanceof PieMenu))
+            return false;
+        PieMenu pie = (PieMenu)event.getListenerActor();
+
+        pie.hoverChildRegionAtStage(event.getStageX(), event.getStageY());
+        return true;
+    }
+
+    @Override
+    public void exit(InputEvent event, float x, float y, int pointer, Actor toActor) {
         if(!(event.getListenerActor() instanceof PieMenu))
             return;
         PieMenu pie = (PieMenu)event.getListenerActor();
 
-        pie.highlightChildRegionAtStage(event.getStageX(), event.getStageY());
-        super.touchDragged(event, x, y, pointer);
+        /* Reset the hover only when the mouse exits the PieMenu. */
+        if(toActor != pie && (toActor == null || !(pie == toActor.getParent())))
+            pie.hoverIndex(-1);
+        super.exit(event, x, y, pointer, toActor);
     }
 }
 ```
 
 
 #### Change Listener
-This listener is called whenever a new child is selected by the user, or when the ``selectIndex(int)`` method is used.
+This ``Listener`` is called whenever a new child is selected by the user, or when the ``selectIndex(int)`` method is used.
 
 Here is how to implement it:
 
@@ -209,16 +306,59 @@ myPieMenu.addListener(new ChangeListener() {
 ```
 
 
-#### Highlight Change Listener
-If [the ``ChangeListener``](#change-listener) wasn't enough, you can add this listener to be able to execute code every time the currently highlighted item changes.
+#### Additional callbacks
+If callbacks executed on selection-changes weren't enough: it's your lucky day! This library offers you an extra ``Listener`` called the ``PieMenuCallbacks`` that includes two more callbacks to be used: one for highlight-changes, and the other one for hover-changes.
 
-Here is how you can implement one:
+An interesting property of these two callbacks is that **they will never both execute for the same action from the user**: highlights and hovers are exclusive by nature of the way the default ``PieMenuClickListener`` implemented them.
+
+
+##### Highlight Change Listener
+Every time the currently highlighted item changes, this will be called. Highlights are only triggered by dragged-movements, that is: if you press, don't release, and move. There is however an exception: the initial click (``touchDown``, in the language of ``ClickListener``s) also triggers a highlight in order to provide visual feedback to the user right away.
+
+Here is how you can implement this ``Listener``:
 
 ```java
-myPieMenu.addListener(new PieMenu.HighlightChangeListener() {
+myPieMenu.addListener(new PieMenu.PieMenuAdditionalChangeListener() {
     @Override
     public void onHighlightChange(int highlightedIndex) {
-        System.out.println("ChangeListener - newly highlighted index: " + highlightedIndex);
+        System.out.println("Highlighted index: " + highlightedIndex);
     }
 });
 ```
+
+
+##### Hover Change Listener
+Every time the currently hovered item changes, this will be called. Hovers are only triggered by mouse movements that do not involve any button being pressed. This also means that **mobile users will never be able to trigger this callback**.
+
+Here is how you can implement this ``Listener``:
+
+```java
+myPieMenu.addListener(new PieMenu.PieMenuAdditionalChangeListener() {
+    @Override
+    public void onHoverChange(int hoveredIndex) {
+        System.out.println("Hovered index: " + hoveredIndex);
+    }
+});
+```
+
+
+
+### Indices
+A ``PieMenu`` generally contains a few ``Actor``s. Those are positioned in a circular fashion around the center of the widget, and are assigned indices based on where they are relative to the ``startDegreesOffset``.
+
+Moving counter-clockwise, starting from the ``startDegreesOffset``, the index of each child (i.e. an ``Actor`` whose parent is the widget) increments, starting from ``0``.
+
+| Index name       | Default value    | Setter                  |
+| ---------------- | ---------------- | ----------------------- |
+| selectedIndex    | ``defaultIndex`` | ``setSelectedIndex``    |
+| highlightedIndex | ``defaultIndex`` | ``setHighlightedIndex`` |
+| hoveredIndex     | -1               | ``setHoveredIndex``     |
+
+Using the setters will not trigger any ``Listener``. The ``defaultIndex`` is a special variable: if you want to find out more, jump to [its own section](#default-index).
+
+Be aware that the selection of an item is generally preceded by a highlight of that item (even if the user didn't drag).
+
+Finally, two relevant methods should be discussed here, for your general convenience:
+
+* ``isValidIndex(int)`` : Given an integer (presumable a child index), finds whether or not it would be a valid candidate to highlight or select. Another way to put it is that the given integer should be able to be used to query an existing ``Actor`` who is contained within the widget.
+* ``mapIndex(int)`` : Used to transform an index into a known range. It'll either remain itself if it was designating a valid child index, else it becomes the ``defaultIndex`` value.
