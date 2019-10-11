@@ -9,7 +9,7 @@
 * **[Animated widget](https://github.com/payne911/PieMenu/wiki/Animated-widget)**
   * [Custom](https://github.com/payne911/PieMenu/wiki/Animated-widget#custom)
   * [Integrated](https://github.com/payne911/PieMenu/wiki/Animated-widget#integrated)
-* [Customizing the widget](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget)
+* **[Customizing the widget](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget)**
   * **[Infographic](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#infographic)**
   * [Appearance](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#appearance)
     * **[Main attributes](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#main-attributes)**
