@@ -17,7 +17,7 @@ Please take note that a `RadialGroup` widget would only be concerned by the thin
     * [Default index](#default-index)
     * [Selection button](#selection-button)
   * **[Listeners](#listeners)**
-    * [Default Click Listener](#default-click-listener) (for mouse interaction)
+    * [Default Click Listener](#default-click-listener) (for user interaction)
     * [Change Listener](#change-listener) (for selection callback)
     * [Additional callbacks](#additional-callbacks)
       * [Highlight Change Listener](#highlight-change-listener)
