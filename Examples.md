@@ -4,7 +4,7 @@ If you came here because you were interested in finding out how to code the most
 
 For a `RadialGroup` example, check out [the button-toggle example](#button-toggle).
 
-Those examples are mostly there for you to get an idea of what is possible, and so that you can easily set yourself up by copying some code. **The actual customization of the behavior and look of your Widget goes beyond what is demonstrated here and you are encouraged to explore the multiple possibilities provided**: you should adapt the Widget to *your* specific needs and requirements.
+Those examples are mostly there for you to get an idea of what is possible, and so that you can easily set yourself up by copying some code. **The actual customization of the behavior and look of your widget goes beyond what is demonstrated here and you are encouraged to explore the multiple possibilities provided**: you should adapt the widget to *your* specific needs and requirements.
 
 The [`Demonstration` class](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/Demonstration.java) basically has more or less all those examples included in a single file. The controls are described in [the project's README](https://github.com/payne911/PieMenu/blob/master/README.md#controls).
 
@@ -28,11 +28,11 @@ It does not use `infiniteRange` and has no `defaultIndex`. It would probably loo
 
 
 ## [Permanent](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/individuals/Permanent.java)
-This menu remains displayed until you want it gone. It restricts the detection of interactions to the radius of the Widget itself: clicking outside of it will not affect its state.
+This menu remains displayed until you want it gone. It restricts the detection of interactions to the radius of the widget itself: clicking outside of it will not affect its state.
 
 To get it to feel a bit more integrated in the window, only a half-circle is drawn at the edge of the screen, rather than floating in the middle of nowhere.
 
-It has a default value for whenever the user's mouse position doesn't correspond to a valid selection. Also, if the user's mouse focus isn't on the Widget, it will keep highlighting the currently selected item.
+It has a default value for whenever the user's mouse position doesn't correspond to a valid selection. Also, if the user's mouse focus isn't on the widget, it will keep highlighting the currently selected item.
 
 ![permanent](https://raw.githubusercontent.com/payne911/PieMenu/master/media/permanent.gif)
 
@@ -40,11 +40,11 @@ It has a default value for whenever the user's mouse position doesn't correspond
 ## [Click-toggle](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/individuals/ClickToggle.java)
 This menu will be displayed only when the user clicks the desired mouse-button (the middle-click, here). Once it is revealed, the user is free to select any option.
 
-There are no restrictions applied to the range of detection of the input click of the user (left-click!): no matter how far the user clicks, the Widget will deduct and select the desired item.
+There are no restrictions applied to the range of detection of the input click of the user (left-click!): no matter how far the user clicks, the widget will deduct and select the desired item.
 
-When the Widget is revealed to the user, his last-selected item will not be highlighted.
+When the widget is revealed to the user, his last-selected item will not be highlighted.
 
-This is the only Widget which features images and drawables, but don't be fooled: all the widgets can do that.
+This is the only widget which features images and drawables, but don't be fooled: all the widgets can do that.
 
 ![click_toggle](https://raw.githubusercontent.com/payne911/PieMenu/master/media/click_toggle.gif)
 
@@ -52,11 +52,11 @@ This is the only Widget which features images and drawables, but don't be fooled
 ## [Click-drag](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/individuals/ClickDrag.java)
 This menu overrides the default selection button to be the right-click. It is also set to be displayed when the user does a right-click. This specific setup gives us **one of the most efficient context menu there is**: the user presses the right-click, **does not release it**, and simply drags/moves the mouse in the direction of the desired item. **It is the act of releasing the click which actually selects the item.** _This is a fundamental principal of how circular context menu may work._
 
-There are no restrictions applied to the range of detection of the input click of the user (left-click!): no matter how far the user clicks, the Widget will deduct and select the desired item.
+There are no restrictions applied to the range of detection of the input click of the user (right-click!): no matter how far the user clicks, the widget will deduct and select the desired item.
 
-The Widget registered a `HighlightChangeListener` and thus allows immediate feedback to the user whenever the currently highlighted item is changed (and thus no actual selection is required for that to happen).
+The widget registered a [`HighlightChangeListener`](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#highlight-change-listener) and thus allows immediate feedback to the user whenever the currently highlighted item is changed (and thus no actual selection is required for that to happen).
 
-Whenever the Widget appears on the screen, it will still show the last selected item as highlighted.
+Whenever the widget appears on the screen, it will still show the last selected item as highlighted.
 
 ![click_drag](https://raw.githubusercontent.com/payne911/PieMenu/master/media/click_drag.gif)
 
@@ -76,7 +76,7 @@ This menu is "attached" to a TextButton. As soon as the user clicks the button, 
 
 Upon release, the TextButton changes its text to reflect the user's selection.
 
-When the user summons the Widget again, it will not be highlighting his last-selected item.
+When the user summons the widget again, it will not be highlighting his last-selected item.
 
 This widget presents [the Animated form](https://github.com/payne911/PieMenu/wiki/Animated-widget) of the PieMenu.
 
