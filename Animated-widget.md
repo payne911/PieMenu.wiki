@@ -1,6 +1,6 @@
 This page talks about the two different approaches: the [integrated](#integrated) way, or the [custom](#custom) way.
 
-In any case, if you change the values of [the style](https://github.com/payne911/PieMenu/wiki/Style-customization), **do not forget to call ``myWidget.setStyle(myWidget.getStyle())`` after your modifications.** This will verify that the entered values are correct and will properly redraw the Widget.
+In any case, if you change the values of [the style](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#style), **do not forget to call ``myWidget.setStyle(myWidget.getStyle())`` after your modifications.** This will verify that the entered values are correct and will properly redraw the Widget.
 
 ### Quick-links
 * [Custom](#custom)
