@@ -43,4 +43,4 @@ The `toggleVisibility(float)` method is also there to automatically transition f
 You can easily get around that through calling `myMenu.setCurrentAngle(myMenu.getStyle().totalDegreesDrawn);`.
 
 ### Drawable background
-As it is, the current implementation does not animate the background if it is a Drawable. However, that is the only variable of [the style](https://github.com/payne911/PieMenu/wiki/Style-customization) that isn't supported by the animation.
+As it is, the current implementation does not animate the background if it is a Drawable. However, that is the only variable of [the style](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#style) that isn't supported by the animation.
