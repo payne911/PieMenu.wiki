@@ -1,6 +1,6 @@
 This page presents the core of this library in terms of how to customize your widget.
 
-Please take note that a `RadialGroup` widget would only be concerned by the things discussed in [the appearance section](#appearance): everything else exclusively relates to a `PieMenu` widget.
+Please take note that [a `RadialGroup` widget](https://github.com/payne911/PieMenu/wiki/Radial-Group-Widget) would only be concerned by the things discussed in [the appearance section](#appearance): everything else exclusively relates to a `PieMenu` widget.
 
 ### Quick-links
 * **[Infographic](#infographic)**
