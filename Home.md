@@ -6,6 +6,7 @@
   * [Click-drag](https://github.com/payne911/PieMenu/wiki/Examples#click-drag)
   * [Button-toggle](https://github.com/payne911/PieMenu/wiki/Examples#button-toggle)
   * [Button-bound](https://github.com/payne911/PieMenu/wiki/Examples#button-bound)
+  * [Keyboard-key-mapping](https://github.com/payne911/PieMenu/wiki/Examples#keyboard-key-mapping)
 * **[Animated widget](https://github.com/payne911/PieMenu/wiki/Animated-widget)**
   * [Custom](https://github.com/payne911/PieMenu/wiki/Animated-widget#custom)
   * [Integrated](https://github.com/payne911/PieMenu/wiki/Animated-widget#integrated)
