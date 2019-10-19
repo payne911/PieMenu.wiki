@@ -15,14 +15,15 @@ The [`Demonstration` class](https://github.com/payne911/PieMenu/blob/master/src/
 * [Click-drag](#click-drag)
 * [Button-toggle](#button-toggle)
 * [Button-bound](#button-bound)
+* [Keyboard-key-mapping](#keyboard-key-mapping)
 
 ---
 
 
 ## [Custom-animated](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/individuals/CustomAnimation.java)
-This menu's goal is to demonstrate how to stray away from the general formula and go ahead with a more customized animation. It has no `innerRadius` and, instead, places its components closer to the edge by overriding the appropriate method.
+This menu's goal is to demonstrate how to stray away from the general formula and go ahead with a more customized animation. It has no inner-radius value and, instead, places its components closer to the edge by [overriding the appropriate method](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#anonymous-class).
 
-It does not use `infiniteRange` and has no `defaultIndex`. It would probably look nice as a simple `RadialGroup` widget, but it's interesting to see just how well the `PieMenu` functionalities still work despite changing the style's values in real-time.
+It [does not use `infiniteRange` and has no `defaultIndex`](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#flags). It would probably look nice as a simple `RadialGroup` widget, but it's interesting to see just how well the `PieMenu` functionalities still work despite changing the style's values in real-time.
 
 ![custom_animation](https://github.com/payne911/PieMenu/blob/master/media/custom_animation.gif?raw=true)
 
@@ -50,7 +51,7 @@ This is the only widget which features images and drawables, but don't be fooled
 
 
 ## [Click-drag](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/individuals/ClickDrag.java)
-This menu overrides the default selection button to be the right-click. It is also set to be displayed when the user does a right-click. This specific setup gives us **one of the most efficient context menu there is**: the user presses the right-click, **does not release it**, and simply drags/moves the mouse in the direction of the desired item. **It is the act of releasing the click which actually selects the item.** _This is a fundamental principal of how circular context menu may work._
+This menu overrides the default selection button to be the right-click. It is also set to be displayed only when the user does a right-click. This specific setup gives us **one of the most efficient context menu there is**: the user presses the right-click, **does not release it**, and simply drags/moves the mouse in the direction of the desired item. **It is the act of releasing the click which actually selects the item.** _This is a fundamental principal of how circular context menu may work._
 
 There are no restrictions applied to the range of detection of the input click of the user (right-click!): no matter how far the user clicks, the widget will deduct and select the desired item.
 
@@ -62,9 +63,9 @@ Whenever the widget appears on the screen, it will still show the last selected 
 
 
 ## [Button-toggle](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/individuals/ButtonToggle.java)
-This is a simple [Radial Group Widget](https://github.com/payne911/PieMenu/wiki/Radial-Group-Widget), and not a Pie Menu. Its visibility is toggled by the pressing of a button.
+This is a simple [`RadialGroup` Widget](https://github.com/payne911/PieMenu/wiki/Radial-Group-Widget), and not a `PieMenu`. Its visibility is toggled by the pressing of a button.
 
-Radial Groups are used to display its children Actors in a circular fashion. **They are nothing more than containers**, and do not provide any other functionalities.
+`RadialGroup`s are used to display its children Actors in a circular fashion. **They are nothing more than containers**, and do not provide any other functionalities.
 
 This widget presents [the Animated form](https://github.com/payne911/PieMenu/wiki/Animated-widget) of the RadialGroup.
 
@@ -81,3 +82,11 @@ When the user summons the widget again, it will not be highlighting his last-sel
 This widget presents [the Animated form](https://github.com/payne911/PieMenu/wiki/Animated-widget) of the PieMenu.
 
 ![button_bound](https://raw.githubusercontent.com/payne911/PieMenu/master/media/button_bound.gif)
+
+
+## [Keyboard-key-mapping](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/individuals/KeyMap.java)
+This menu overrides [the default ``PieMenuClickListener``](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#default-click-listener) in order to add the functionality that allows one to map a keyboard-key stroke to a selected index. The red numbers let the user know which number it can press-down with its keyboard to trigger the selection of the associated slice.
+
+It uses many [flags](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#flags), namely: `middleCancel`, `infiniteRange` and `defaultIndex`. This makes it so that a click within the inner-radius will automatically select the default index. If no default index had been set, that click within the inner-radius would've simply been interpreted as a cancel, basically.
+
+![button_bound](https://raw.githubusercontent.com/payne911/PieMenu/master/media/keyboard.gif)
