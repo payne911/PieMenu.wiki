@@ -54,7 +54,7 @@ The order of the variables in the following table is the order used by the const
 Thus, the widget presented in [the infographic section](#infographic) would be instantiated with the following constructor: 
 
 ```java
-PieMenu myPieMenu = new PieMenu(batch, whitePixel, 130, 50, 180, 320); 
+PieMenu myPieMenu = new PieMenu(batch, whitePixel, 130, 50f/130, 180, 320); 
 ```
 
 
