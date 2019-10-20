@@ -40,7 +40,7 @@ Anything that changes the way the widget is visually represented to the user app
 
 
 ### Main attributes
-The main attributes are set within the constructors of your widget. Setters are also available so that you can modify those values whenever you want. They are attributes of the ``RadialGroup`` class and determine the spatial properties of the widget such as how big it is and many degrees it spans.
+The main attributes are set within the constructors of your widget. Setters are also available so that you can modify those values whenever you want. They are attributes of the ``RadialGroup`` class and determine the spatial properties of the widget such as how big it is and how many degrees it spans.
 
 The order of the variables in the following table is the order used by the constructors of this library.
 
