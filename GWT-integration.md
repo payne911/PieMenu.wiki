@@ -5,8 +5,10 @@ allprojects {
 
     ext {
         ...
-        shapedrawerVersion = '2.0.3' // add this line
+        shapedrawerVersion = '2.0.3'  // add this line
     }
+    ...
+}
 ```
 
 ```groovy
@@ -18,8 +20,8 @@ project(":html") {
 
     dependencies {
         ...
-        implementation "space.earlygrey:shapedrawer:$shapedrawerVersion:sources" // add this line
-        api "com.github.payne911:PieMenu:$pieMenuVersion:sources" // add this line
+        implementation "space.earlygrey:shapedrawer:$shapedrawerVersion:sources"  // add this line
+        api "com.github.payne911:PieMenu:$pieMenuVersion:sources"  // add this line
     }
 }
 ```
@@ -27,6 +29,6 @@ project(":html") {
 Then add the following line in your `html` module's ``GdxDefinition.gwt.xml``:
 
 ```xml
-<inherits name="space.earlygrey.shapedrawer"/>
-<inherits name="PieMenu"/>
-```
+<module rename-to="html">
+    <inherits name="PieMenu"/>  <!-- add this line -->
+</module>```
