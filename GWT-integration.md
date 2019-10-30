@@ -31,4 +31,5 @@ Then add the following line in your `html` module's ``GdxDefinition.gwt.xml``:
 ```xml
 <module rename-to="html">
     <inherits name="PieMenu"/>  <!-- add this line -->
-</module>```
+</module>
+```
