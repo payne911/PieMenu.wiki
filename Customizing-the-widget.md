@@ -227,7 +227,7 @@ Jump to [the default click listener section](#default-click-listener) to learn m
 ``Listeners`` are an integral part of what makes the ``PieMenu`` what it is: they define the sequence of operations to be executed based on user's interactions and inputs.
 
 #### Default Click Listener
-The ``PieMenuClickListener`` is added to the widget by default when it is instantiated. You are not obligated to use it, but it has been designed to work "as is", for the most part. If you ever want to change that, the following line should be used and takes care of removing the default listener and replacing it with your own:
+The ``PieMenuListener`` is added to the widget by default when it is instantiated. You are not obligated to use it, but it has been designed to work "as is", for the most part. If you ever want to change that, the following line should be used and takes care of removing the default listener and replacing it with your own:
 
 ```java
 myPieMenu.setPieMenuListener(new MyOwnAmazingInputListener());
@@ -235,68 +235,73 @@ myPieMenu.setPieMenuListener(new MyOwnAmazingInputListener());
 
 To see an example of how to do that, you might be interested in [the Keyboard-Key-Mapping example](https://github.com/payne911/PieMenu/wiki/Examples#keyboard-key-mapping).
 
-In any case, here is the code of the ``PieMenuClickListener `` in all of its glory. Feel free to reuse any part of it within your own implementations:
+In any case, here is the code of the ``PieMenuListener `` in all of its glory. Feel free to reuse any part of it within your own implementations:
 
 ```java
-public static class PieMenuClickListener extends ClickListener {
+public static class PieMenuListener extends ClickListener {
 
-    public PieMenuClickListener() {
+    private PieMenu pieMenu;
+
+    /**
+     * @return the {@link PieMenu} that contains this {@link PieMenuListener}.
+     */
+    public PieMenu getPieMenu() {
+        return pieMenu;
+    }
+
+    public PieMenuListener(PieMenu pieMenu) {
         setTapSquareSize(Integer.MAX_VALUE);
+        this.pieMenu = pieMenu;
     }
 
     @Override
     public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
-        if(!(event.getListenerActor() instanceof PieMenu))
+        if(event.getListenerActor() != pieMenu)
             return false;
-        PieMenu pie = (PieMenu)event.getListenerActor();
 
-        boolean accepted = (button == pie.getSelectionButton());
+        boolean accepted = (button == pieMenu.getSelectionButton());
         if(accepted)
-            pie.highlightChildRegionAtStage(event.getStageX(), event.getStageY());
+            pieMenu.highlightChildRegionAtStage(event.getStageX(), event.getStageY());
         return accepted;
     }
 
     @Override
     public void touchDragged(InputEvent event, float x, float y, int pointer) {
-        if(!(event.getListenerActor() instanceof PieMenu))
+        if(event.getListenerActor() != pieMenu)
             return;
-        PieMenu pie = (PieMenu)event.getListenerActor();
 
-        pie.highlightChildRegionAtStage(event.getStageX(), event.getStageY());
+        pieMenu.highlightChildRegionAtStage(event.getStageX(), event.getStageY());
         super.touchDragged(event, x, y, pointer);
     }
 
     @Override
     public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
-        if(!(event.getListenerActor() instanceof PieMenu))
+        if(event.getListenerActor() != pieMenu)
             return;
-        PieMenu pie = (PieMenu)event.getListenerActor();
 
-        if(button != pie.getSelectionButton())
+        if(button != pieMenu.getSelectionButton())
             return;
-        pie.selectChildRegionAtStage(event.getStageX(), event.getStageY()); // todo: just use highlighted instead of finding index again?
+        pieMenu.selectChildRegionAtStage(event.getStageX(), event.getStageY());
         super.touchUp(event, x, y, pointer, button);
     }
 
     @Override
     public boolean mouseMoved(InputEvent event, float x, float y) {
-        if(!(event.getListenerActor() instanceof PieMenu))
+        if(event.getListenerActor() != pieMenu)
             return false;
-        PieMenu pie = (PieMenu)event.getListenerActor();
 
-        pie.hoverChildRegionAtStage(event.getStageX(), event.getStageY());
+        pieMenu.hoverChildRegionAtStage(event.getStageX(), event.getStageY());
         return true;
     }
 
     @Override
     public void exit(InputEvent event, float x, float y, int pointer, Actor toActor) {
-        if(!(event.getListenerActor() instanceof PieMenu))
+        if(event.getListenerActor() != pieMenu)
             return;
-        PieMenu pie = (PieMenu)event.getListenerActor();
 
         /* Reset the hover only when the mouse exits the PieMenu. */
-        if(toActor != pie && (toActor == null || !(event.getTarget().isDescendantOf(pie))))
-            pie.hoverIndex(-1);
+        if(toActor != pieMenu && (toActor == null || !(toActor.isDescendantOf(pieMenu)) || !(event.getTarget().isDescendantOf(pieMenu))))
+            pieMenu.hoverIndex(-1);
         super.exit(event, x, y, pointer, toActor);
     }
 }
@@ -321,7 +326,7 @@ myPieMenu.addListener(new ChangeListener() {
 #### Additional callbacks
 If callbacks executed on selection-changes weren't enough: it's your lucky day! This library offers you an extra ``Listener`` called the ``PieMenuCallbacks`` that includes two more callbacks to be used: one for highlight-changes, and the other one for hover-changes.
 
-An interesting property of these two callbacks is that **they will never both execute for the same action from the user**: highlights and hovers are exclusive by nature of the way the default ``PieMenuClickListener`` implemented them.
+An interesting property of these two callbacks is that **they will never both execute for the same action from the user**: highlights and hovers are exclusive by nature of the way the default ``PieMenuListener`` implemented them.
 
 
 ##### Highlight Change Listener
