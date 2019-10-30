@@ -235,7 +235,7 @@ myPieMenu.setPieMenuListener(new MyOwnAmazingInputListener());
 
 To see an example of how to do that, you might be interested in [the Keyboard-Key-Mapping example](https://github.com/payne911/PieMenu/wiki/Examples#keyboard-key-mapping).
 
-In any case, here is the code of the ``PieMenuListener `` in all of its glory. Feel free to reuse any part of it within your own implementations:
+In any case, here is the code of the ``PieMenuListener`` in all of its glory. Feel free to reuse any part of it within your own implementations:
 
 ```java
 public static class PieMenuListener extends ClickListener {
