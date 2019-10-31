@@ -74,7 +74,7 @@ The `RadialGroupStyle` contains most of the visual characteristics of the widget
 
 | Variable's name | Type | Comment | Description |
 | --------------- | ---- | ------- | ----------- |
-| background | TransformDrawable | Recommended. Optional. | A background that will be drawn behind everything else within the widget. Be mindful of the fact that this is unaffected by any of the other variables: it will be resized to fit in the whole region that represents the position, width and height of the widget. |
+| background | Drawable | Recommended. Optional. | A background that will be drawn behind everything else within the widget. Be mindful of the fact that this is unaffected by any of the other variables: it will be resized to fit in the whole region that represents the position, width and height of the widget. |
 | backgroundColor | Color | Optional. | A background color that, if provided, will be drawn over the background image and below everything else. It mostly acts as a quick set up option if you do not have an image for you background. |
 | separatorColor | Color | Recommended. Optional. | The color used by the separating lines between each item. It is recommended mostly for the case where you are not defining an `alternateSliceColor`. If you do not define a `separatorWidth` along with this value, no lines will be visible. |
 | sliceColor | Color | Recommended. Optional. | The color used to fill the "pie sectors" of each item. Consider using a fairly low alpha value if you are providing a `background` image. |
