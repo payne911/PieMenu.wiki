@@ -85,7 +85,7 @@ This widget presents [the Animated form](https://github.com/payne911/PieMenu/wik
 
 
 ## [Keyboard-key-mapping](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/individuals/KeyMap.java)
-This menu overrides [the default ``PieMenuListener``](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#default-click-listener) in order to add the functionality that allows one to map a keyboard-key stroke to a selected index. The red numbers let the user know which number it can press-down with its keyboard to trigger the selection of the associated slice.
+This menu overrides [the default ``PieMenuListener``](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#default-click-listener) in order to add the functionality that allows one to map a keyboard-key stroke to a selected index (in this case, the menu actually wraps the ``PieMenuListener`` with extra functionalities, rather than completely replacing it). The red numbers let the user know which number it can press-down with its keyboard to trigger the selection of the associated slice.
 
 It uses many [flags](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#flags), namely: `middleCancel`, `infiniteRange` and `defaultIndex`. This makes it so that a click within the inner-radius will automatically select the default index. If no default index had been set, that click within the inner-radius would've simply been interpreted as a cancel, basically.
 
