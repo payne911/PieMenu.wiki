@@ -61,7 +61,7 @@ PieMenu myPieMenu = new PieMenu(batch, whitePixel, 130, 50f/130, 180, 320);
 ### Style
 The ``Style`` is used to set up a "Skin" or "Theme" for your widget. The different attributes will be presented via their variable's name within the class that implements them.
 
-If you ever want to change those variables after have instantiated your widget, make sure to apply the changes this way by calling `myWidget.setStyle()`. Here is an example:
+If you ever want to change those variables after you have instantiated your widget, make sure to apply the changes by calling `myWidget.setStyle()`. Here is an example:
 
 ```java
 myWidget.getStyle().separatorWidth += 1;
