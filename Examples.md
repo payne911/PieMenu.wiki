@@ -63,7 +63,7 @@ Whenever the widget appears on the screen, it will still show the last selected 
 
 
 ## [Button-toggle](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/individuals/ButtonToggle.java)
-This is a simple [`PieWidget`](https://github.com/payne911/PieMenu/wiki/RadialGroup-vs-PieWidget-vs-PieMenu), and not a `PieMenu`. Its visibility is toggled by the pressing of a button.
+This is a simple [`PieWidget`](https://github.com/payne911/PieMenu/wiki/RadialGroup-vs-PieWidget-vs-PieMenu#pie-widget), and not a `PieMenu`. Its visibility is toggled by the pressing of a button.
 
 `PieWidget`s are just like `RadialGroup`s, except that they allow you to draw certain elements as well. **They are nothing more than containers**, and do not provide any other functionalities. If you feel confused, feel free to check out the wiki page that explains the difference between the 3 types of widgets this library offers.
 
