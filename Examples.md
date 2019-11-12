@@ -2,7 +2,7 @@
 
 If you came here because you were interested in finding out how to code the most representational member of the circular context menu family, you should go check out [the click-drag example](#click-drag).
 
-For a `RadialGroup` example, check out [the button-toggle example](#button-toggle).
+For a `PieWidget` example, check out [the button-toggle example](#button-toggle).
 
 Those examples are mostly there for you to get an idea of what is possible, and so that you can easily set yourself up by copying some code. **The actual customization of the behavior and look of your widget goes beyond what is demonstrated here and you are encouraged to explore the multiple possibilities provided**: you should adapt the widget to *your* specific needs and requirements.
 
@@ -63,9 +63,9 @@ Whenever the widget appears on the screen, it will still show the last selected 
 
 
 ## [Button-toggle](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/individuals/ButtonToggle.java)
-This is a simple [`RadialGroup` Widget](https://github.com/payne911/PieMenu/wiki/Radial-Group-Widget), and not a `PieMenu`. Its visibility is toggled by the pressing of a button.
+This is a simple [`PieWidget`](https://github.com/payne911/PieMenu/wiki/RadialGroup-vs-PieWidget-vs-PieMenu), and not a `PieMenu`. Its visibility is toggled by the pressing of a button.
 
-`RadialGroup`s are used to display its children Actors in a circular fashion. **They are nothing more than containers**, and do not provide any other functionalities.
+`PieWidget`s are just like `RadialGroup`s, except that they allow you to draw certain elements as well. **They are nothing more than containers**, and do not provide any other functionalities. If you feel confused, feel free to check out the wiki page that explains the difference between the 3 types of widgets this library offers.
 
 This widget presents [the Animated form](https://github.com/payne911/PieMenu/wiki/Animated-widget) of the RadialGroup.
 
