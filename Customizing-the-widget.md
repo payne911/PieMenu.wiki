@@ -7,7 +7,7 @@ Please take note that [a `PieWidget`](https://github.com/payne911/PieMenu/wiki/R
 * [Appearance](#appearance)
   * **[Main attributes](#main-attributes)**
   * [Style](#style)
-    * [Radial Group Style](#radial-group-style)
+    * [Pie Widget Style](#pie-widget-style)
     * [Pie Menu Style](#pie-menu-style)
   * [Anonymous class](#anonymous-class)
 * [Pie Menu Behavior](#pie-menu-behavior)
@@ -46,7 +46,7 @@ The order of the variables in the following table is the order used by the const
 
 | Variable's name | Type | Comment | Description |
 | --------------- | ---- | ------- | ----------- |
-| **minRadius** | float | **Required.** | The radius that defines how big the widget will be (in terms of scene2d, this is actually half the "minimal size" this widget will ever take). It must be bigger than 1. |
+| **preferredRadius** | float | **Required.** | The radius that defines the preferred size of the widget (under certain conditions it could adopt another size). It must be bigger than 1. |
 | innerRadiusPercent | float | Optional. | If provided, the [`sliceColor`](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#style) will only fill the region defined between the radius and its percentage value coming from this. For example, having a `minRadius` of `80` and an `innerRadiusPercent` of `0.5` will mean that the inner-radius will stand at 40 pixels from the center of the widget. A hole will be left into the middle of the widget, like a doughnut, and if a [`background`](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#style) or a [`backgroundColor`](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#style) was provided, it will be visible in the middle. Actors inserted into the widget are by default placed in the middle between the inner-radius and the radius. |
 | startDegreesOffset | float | Optional. | Considers that angles start at 0 along the x-axis and increment up to 360 in a counter-clockwise fashion. Defines how far from that origin the `totalDegreesDrawn` will be drawn. For example, if `startDegreesOffset = 90` and `totalDegreesDrawn = 180`, you would obtain the left half of a circle. All the children would be spread within that half-circle evenly. |
 | **totalDegreesDrawn** | float | **Required.** | If not defined, will be initialized to 360 by default. Determines the total amount of degrees into which the contained Actors will be spread. For example, if `startDegreesOffset = 0` and `totalDegreesDrawn = 180`, you would obtain the top half of a circle. |
@@ -54,7 +54,7 @@ The order of the variables in the following table is the order used by the const
 Thus, the widget presented in [the infographic section](#infographic) would be instantiated with the following constructor: 
 
 ```java
-PieMenu myPieMenu = new PieMenu(batch, whitePixel, 130, 50f/130, 180, 320); 
+PieMenu myPieMenu = new PieMenu(whitePixel, 130, 50f/130, 180, 320); 
 ```
 
 
@@ -69,8 +69,8 @@ myWidget.setStyle(myWidget.getStyle());
 ```
 
 
-#### Radial Group Style
-The `RadialGroupStyle` contains most of the visual characteristics of the widgets this library enables you to manipulate.
+#### Pie Widget Style
+The `PieWidgetStyle` contains most of the visual characteristics of the widgets this library enables you to manipulate.
 
 | Variable's name | Type | Comment | Description |
 | --------------- | ---- | ------- | ----------- |
@@ -85,7 +85,7 @@ The `RadialGroupStyle` contains most of the visual characteristics of the widget
 
 
 #### Pie Menu Style
-The `PieMenuStyle` extends the `RadialGroupStyle`: this means that everything that was described in [the Radial Group Style section](#radial-group-style) also applies here.
+The `PieMenuStyle` extends the `PieWidgetStyle`: this means that everything that was described in [the Pie Widget Style section](#pie-widget-style) also applies here.
 
 | Variable's name | Type | Comment | Description |
 | --------------- | ---- | ------- | ----------- |
@@ -114,7 +114,7 @@ If you aren't familiar with the concept of ``anonymous class``, just look at thi
 float time;
 final float BASE_RADIUS = 180;
 
-RadialGroup myRad = new RadialGroup(batch, whitePixel, style, BASE_RADIUS) {
+PieWidget myRad = new PieWidget(whitePixel, style, BASE_RADIUS) {
 
     @Override
     public float getActorDistanceFromCenter(Actor actor) {
@@ -161,7 +161,7 @@ Keep in mind that you do **not** need to override any of those: they are only th
 
 
 ## Pie Menu Behavior
-The `PieMenu` is a wonderful beast which acts as a wrapper around the `RadialGroup`'s basic functionalities: it provides the programmer with an easy way to interact with the widget. This section will talk about how you can customize the behavior of your `PieMenu`.
+The `PieMenu` is a wonderful beast which acts as a wrapper around the `PieWidget`'s (and thus `RadialGroup`'s) basic functionalities: it provides the programmer with an easy way to interact with the widget. This section will talk about how you can customize the behavior of your `PieMenu`.
 
 
 ### Flags
