@@ -20,6 +20,6 @@
     * **[Default behavior](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#default-behavior)**
     * **[Listeners](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#listeners)**
     * [Indices](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#indices)
-* [Choosing your widget type: RadialGroup vs PieWidget vs PieMenu](https://github.com/payne911/PieMenu/wiki/RadialGroup-vs-PieWidget-vs-PieMenu)
+* **[Choosing your widget type: RadialGroup vs PieWidget vs PieMenu](https://github.com/payne911/PieMenu/wiki/RadialGroup-vs-PieWidget-vs-PieMenu)**
 * [GWT integration](https://github.com/payne911/PieMenu/wiki/GWT-integration)
 * [Contributing](https://github.com/payne911/PieMenu/wiki/Contributing)
