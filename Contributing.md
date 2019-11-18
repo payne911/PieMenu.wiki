@@ -3,6 +3,9 @@ If you are looking forward to helping this library grow, here is a list of Pull 
 ### Animations
 The current implementation is sloppy and involves a lot of duplicated code. Ideally, we would offer something similar to how [libGDX's `Dialog`](https://github.com/libgdx/libgdx/blob/master/gdx/src/com/badlogic/gdx/scenes/scene2d/ui/Dialog.java) works, that is: animations done with [`Actions`](https://github.com/libgdx/libgdx/wiki/Actions).
 
+## Drawables
+The Style should probably allow to use scene2d `Drawable`s instead of `Color`s for the different states (selected, hovered, and highlighted).
+
 ### Poolable HighlightChangeEvent
 The `HighlightChangeListener` has the potential of instantiating a lot of `HighlightChangeEvent` : it is possible that the library would be more efficient if a Pool was used instead.
 
