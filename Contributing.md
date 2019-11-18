@@ -22,3 +22,10 @@ The operation should possibly be overriden so as to be able to properly apply it
 
 ### Stand-alone library
 It is possible to even abstract this library from libGDX's `scene2d` itself. As long as people don't add Actors or a Drawable background, everything can be done with only a `ShapeRenderer`: maybe some people don't want to have to bother with the libGDX's `Stage`.
+
+# Where to start
+It's always overwhelming to start on a new code-base. I thought it might be useful for the potential helpers to have a list of some of the methods that are the most at the core of the library:
+
+* `hit` : affects the dispatching of the events related to the mouse (on the scene2d side of things).
+* `layout` : affects the layout of the children of all the widgets (on the scene2d side of things).
+* `findChildIndexAtStage` : used by the library to find which slice a position within the Stage might map to.
