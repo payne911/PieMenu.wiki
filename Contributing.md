@@ -4,7 +4,7 @@ If you are looking forward to helping this library grow, here is a list of Pull 
 The current implementation is sloppy and involves a lot of duplicated code. Ideally, we would offer something similar to how [libGDX's `Dialog`](https://github.com/libgdx/libgdx/blob/master/gdx/src/com/badlogic/gdx/scenes/scene2d/ui/Dialog.java) works, that is: animations done with [`Actions`](https://github.com/libgdx/libgdx/wiki/Actions).
 
 ### Drawables
-The Style should probably allow to use scene2d `Drawable`s instead of `Color`s for the different states (selected, hovered, and highlighted).
+The Style should probably allow to use scene2d `Drawable`s instead of `Color`s for the different states (selected, hovered, and highlighted). Here is an image to better illustrate the functionalities such a feature would support:
 
 ![example image](https://raw.githubusercontent.com/payne911/PieMenu/master/media/PieMenu_Drawable_Example.png)
 
