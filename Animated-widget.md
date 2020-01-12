@@ -30,7 +30,7 @@ As it is, it is probable that future versions will change the way they are imple
 ![button_toggle](https://raw.githubusercontent.com/payne911/PieMenu/master/media/button_toggle.gif)
 
 ## Animating your menus
-Any `RadialGroup` or `PieMenu` can be quickly changed into its Animated version: just change the declaration line such as `PieMenu myMenu = new PieMenu(...);` to `AnimatedPieMenu myMenu = new AnimatedPieMenu(...);`.
+Any `RadialGroup`, `PieWidget` or `PieMenu` can be quickly changed into its Animated version: just change the declaration line such as `PieMenu myMenu = new PieMenu(...);` to `AnimatedPieMenu myMenu = new AnimatedPieMenu(...);`.
 
 You can then call methods such as `transitionToOpening(float)` or `animateOpening(float)` to obtain an unfolding animation. The same goes for `transitionToClosing(float)` and `animateClosing(float)`. The input `float` is the amount of seconds the animation should take to finish.
 
