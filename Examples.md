@@ -67,7 +67,7 @@ This is a simple [`PieWidget`](https://github.com/payne911/PieMenu/wiki/RadialGr
 
 `PieWidget`s are just like `RadialGroup`s, except that they allow you to draw certain elements as well. **They are nothing more than containers**, and do not provide any other functionalities. If you feel confused, feel free to check out the wiki page that explains the difference between the 3 types of widgets this library offers.
 
-This widget presents [the Animated form](https://github.com/payne911/PieMenu/wiki/Animated-widget) of the RadialGroup.
+This widget presents [the Animated form](https://github.com/payne911/PieMenu/wiki/Animated-widget) of the `PieWidget`.
 
 ![button_toggle](https://raw.githubusercontent.com/payne911/PieMenu/master/media/button_toggle.gif)
 
