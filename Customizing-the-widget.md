@@ -174,10 +174,10 @@ If you decide not to use [the (default) ``PieMenuClickListener``](#default-click
 | Flag                         | Default value        | Setter                          |
 | ---------------------------- | -------------------- | ------------------------------- |
 | [Infinite selection range](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#infinite-selection-range)     | false                | ``setInfiniteSelectionRange``   |
-| Middle cancel                | false                | ``setMiddleCancel``             |
-| Default index                | -1                   | ``setDefaultIndex``             |
-| Selection button             | Input.Buttons.LEFT   | ``setSelectionButton``          |
-| Pie Menu Listener            | PieMenuClickListener | ``setPieMenuListener``          |
+| [Middle cancel](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#middle-cancel)                | false                | ``setMiddleCancel``             |
+| [Default index](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#default-index)                | -1                   | ``setDefaultIndex``             |
+| [Selection button](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#selection-button)             | Input.Buttons.LEFT   | ``setSelectionButton``          |
+| [Pie Menu Listener](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#pie-menu-listener)            | PieMenuClickListener | ``setPieMenuListener``          |
 
 To summarize: the default values make it so that the user will only be able to interact with a standard ``PieMenu`` using a left-click button of the mouse (or a simple touch of the finger on a mobile phone) within the boundaries of the sectors defined by [the radii](#main-attributes). The `middleCancel` flag only applies when the `infiniteRange` is activated.
 
