@@ -173,7 +173,7 @@ If you decide not to use [the (default) ``PieMenuClickListener``](#default-click
 #### Default behavior
 | Flag                         | Default value        | Setter                          |
 | ---------------------------- | -------------------- | ------------------------------- |
-| Infinite selection range     | false                | ``setInfiniteSelectionRange``   |
+| [Infinite selection range](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#infinite-selection-range)     | false                | ``setInfiniteSelectionRange``   |
 | Middle cancel                | false                | ``setMiddleCancel``             |
 | Default index                | -1                   | ``setDefaultIndex``             |
 | Selection button             | Input.Buttons.LEFT   | ``setSelectionButton``          |
