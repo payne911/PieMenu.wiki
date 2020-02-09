@@ -6,7 +6,7 @@ For a `PieWidget` example, check out [the button-toggle example](#button-toggle)
 
 Those examples are mostly there for you to get an idea of what is possible, and so that you can easily set yourself up by copying some code. **The actual customization of the behavior and look of your widget goes beyond what is demonstrated here and you are encouraged to explore the multiple possibilities provided**: you should adapt the widget to *your* specific needs and requirements (see [Customizing the widget](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget) for more details).
 
-The [`Demonstration` class](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/Demonstration.java) basically has most of those examples included in a single file. The controls are described in [the project's README](https://github.com/payne911/PieMenu/blob/master/README.md#controls).
+The [`Demonstration` class](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/Demonstration.java) basically has most of those examples included in a single file. It's the class used to generate [the online demo](https://payne911.github.io/PieMenu/).
 
 ### Quick-links
 * [Custom-animated](#custom-animated)
