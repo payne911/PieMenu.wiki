@@ -8,6 +8,14 @@ The current implementation is sloppy and involves a lot of duplicated code. Idea
 
 ![example image](https://raw.githubusercontent.com/payne911/PieMenu/master/media/PieMenu_Drawable_Example.png)
 
+### Relevancy-sort
+A flag should be available to sort elements as presented in the image below. First element should be at 12 o'clock, and the rest of the elements would alternatively be inserted on each side.
+
+### Multi-level menu
+There should be an easy integration for supporting multiple levels of menu.
+
+![another example image](https://raw.githubusercontent.com/payne911/PieMenu/master/media/levels_sort.png)
+
 ### Poolable HighlightChangeEvent *(a PR is currently under review)*
 The `HighlightChangeListener` has the potential of instantiating a lot of `HighlightChangeEvent` : it is possible that the library would be more efficient if a Pool was used instead.
 
