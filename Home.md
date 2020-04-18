@@ -4,6 +4,7 @@
   * [Permanent](https://github.com/payne911/PieMenu/wiki/Examples#permanent)
   * [Click-toggle](https://github.com/payne911/PieMenu/wiki/Examples#click-toggle)
   * [Click-drag](https://github.com/payne911/PieMenu/wiki/Examples#click-drag)
+  * [Nested-menu](https://github.com/payne911/PieMenu/wiki/Examples#nested-menu)
   * [Button-toggle](https://github.com/payne911/PieMenu/wiki/Examples#button-toggle)
   * [Button-bound](https://github.com/payne911/PieMenu/wiki/Examples#button-bound)
   * [Keyboard-key-mapping](https://github.com/payne911/PieMenu/wiki/Examples#keyboard-key-mapping)
