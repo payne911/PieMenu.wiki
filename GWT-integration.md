@@ -5,7 +5,7 @@ allprojects {
 
     ext {
         ...
-        shapedrawerVersion = '2.1.0'  // add this line
+        shapedrawerVersion = '2.3.0'  // add this line
     }
     ...
 }
