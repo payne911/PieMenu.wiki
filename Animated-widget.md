@@ -17,7 +17,7 @@ You can let your creativity run loose with the way the widgets have been made.
 
 ![custom_animation](https://github.com/payne911/PieMenu/blob/master/media/custom_animation.gif?raw=true)
 
-[This example](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/individuals/CustomAnimation.java) (shown animated right above) is a good demonstration of how you can modify in real-time the values of your Widget.
+[This example](https://github.com/payne911/PieMenu/blob/master/src/test/java/com/payne/games/piemenu/codeExamples/CustomAnimation.java) (shown animated right above) is a good demonstration of how you can modify in real-time the values of your Widget.
 
 
 # Integrated
