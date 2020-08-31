@@ -1,7 +1,9 @@
 If you are looking forward to helping this library grow, here is a list of Pull Requests you could send our way. Please issue the request to be merged with the `pull_request` branch of the project.
 
-### Animations *(a PR is currently under review)*
+### Animations
 The current implementation is sloppy and involves a lot of duplicated code. Ideally, we would offer something similar to how [libGDX's `Dialog`](https://github.com/libgdx/libgdx/blob/master/gdx/src/com/badlogic/gdx/scenes/scene2d/ui/Dialog.java) works, that is: animations done with [`Actions`](https://github.com/libgdx/libgdx/wiki/Actions).
+
+As it is, there is a [branch under development](https://github.com/payne911/PieMenu/tree/feature/radiusAnimation), but I'm not specifically proud of what's going on in there. I'm hoping someone else's work would prove to be much nicer.
 
 ### Drawables
 [The Style](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#style) should probably also support using scene2d `Drawable`s (instead of only `Color`s) for the different states (selected, hovered, and highlighted). Here is an image to better illustrate the functionalities such a feature would support:
