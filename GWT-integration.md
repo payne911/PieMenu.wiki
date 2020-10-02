@@ -42,7 +42,7 @@ public class GwtLauncher extends GwtApplication {
 	@Override
 	public GwtApplicationConfiguration getConfig () {
 		GwtApplicationConfiguration config = new GwtApplicationConfiguration(/*whatever*/);
-		config.antialiasing = true; // sharper rendering
+		config.antialiasing = true; // "sharper" rendering (through a "blurr" of edges)
 		return config;
 	}
 ```
