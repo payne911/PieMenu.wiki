@@ -47,6 +47,6 @@ public class GwtLauncher extends GwtApplication {
 	}
 ```
 
-Here is an image for comparison:
+Here is an image for comparison (assuming you hadn't enabled antialiasing in the first place):
 
 ![antialiasing_gwt](https://raw.githubusercontent.com/payne911/PieMenu/master/media/antialiasing_gwt.png)
