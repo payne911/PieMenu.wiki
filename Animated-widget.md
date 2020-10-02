@@ -21,9 +21,9 @@ You can let your creativity run loose with the way the widgets have been made.
 
 
 # Integrated
-A very basic "folding/unfolding" animation comes with the library: it was introduced via new classes because it wraps new functionalities around the non-animated implementations.
+A very basic "folding/unfolding" animation comes with the library: it was introduced via new classes because it wraps new functionalities around the non-animated implementations. They are a great way to obtain a simple working-out-of-the-box animation to spicy things up quickly.
 
-As it is, it is probable that future versions will change the way they are implemented, hence them being marked as `@Deprecated`. They have been released this early in the production process just so that people have easy access to a simple working-out-of-the-box animation to spicy things up quickly.
+As it is, it is probable that future versions will change the way they are implemented to allow more flexbility on the animations (through libGDX's ``Actions``).
 
 [This example](https://github.com/payne911/PieMenu/wiki/Examples#button-toggle) (with code) is a good demonstration of what the animation looks like and how it can be used.
 
