@@ -49,4 +49,4 @@ public class GwtLauncher extends GwtApplication {
 
 Here is an image for comparison:
 
-![gwt_antialising](https://raw.githubusercontent.com/payne911/PieMenu/master/media/antialising_gwt.png)
+![antialiasing_gwt](https://raw.githubusercontent.com/payne911/PieMenu/master/media/antialiasing_gwt.png)
