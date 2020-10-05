@@ -173,6 +173,7 @@ If you decide not to use [the (default) ``PieMenuClickListener``](#default-click
 #### Default behavior
 | Flag                         | Default value        | Setter                          |
 | ---------------------------- | -------------------- | ------------------------------- |
+| [Hit through inner-radius](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#hit-through-inner-radius)     | true                 | ``setInfiniteSelectionRange``   |
 | [Infinite selection range](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#infinite-selection-range)     | false                | ``setInfiniteSelectionRange``   |
 | [Middle cancel](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#middle-cancel)                | false                | ``setMiddleCancel``             |
 | [Default index](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#default-index)                | -1                   | ``setDefaultIndex``             |
@@ -180,6 +181,12 @@ If you decide not to use [the (default) ``PieMenuClickListener``](#default-click
 | [Pie Menu Listener](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#pie-menu-listener)            | PieMenuClickListener | ``setPieMenuListener``          |
 
 To summarize: the default values make it so that the user will only be able to interact with a standard ``PieMenu`` using a left-click button of the mouse (or a simple touch of the finger on a mobile phone) within the boundaries of the sectors defined by [the radii](#main-attributes). The `middleCancel` flag only applies when the `infiniteRange` is activated.
+
+
+#### Hit through inner-radius
+Determines whether or not a click event should propagate through an inner-radius (despite the presence or not of a [`backgroundColor`](#pie-widget-style), for example).
+
+If you were placing a `PieWidget` around a `Button`, for example, and you didn't want the users to be able to click through the inner-radius and trigger the button's listener, you would want to set this flag to `false`.
 
 
 #### Infinite selection range
