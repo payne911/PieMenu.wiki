@@ -1,6 +1,6 @@
 This page presents the core of this library in terms of how to customize your widget.
 
-Please take note that [a `PieWidget`](https://github.com/payne911/PieMenu/wiki/RadialGroup-vs-PieWidget-vs-PieMenu#pie-widget) would only be concerned by the things discussed in [the appearance section](#appearance): everything else exclusively relates to a `PieMenu` widget.
+Please take note that [a `PieWidget`](https://github.com/payne911/PieMenu/wiki/RadialGroup-vs-PieWidget-vs-PieMenu#pie-widget) would only be concerned by the things discussed in [the appearance section](#appearance) and the [`hit through inner-radius`](#hit-through-inner-radius) flag: everything else exclusively relates to a `PieMenu` widget.
 
 ### Quick-links
 * **[Infographic](#infographic)**
@@ -13,6 +13,7 @@ Please take note that [a `PieWidget`](https://github.com/payne911/PieMenu/wiki/R
 * [Pie Menu Behavior](#pie-menu-behavior)
   * [Flags](#flags)
     * **[Default behavior](#default-behavior)**
+    * [Hit through inner-radius](#hit-through-inner-radius)
     * [Infinite selection range](#infinite-selection-range)
     * [Middle cancel](#middle-cancel)
     * [Default index](#default-index)
@@ -47,7 +48,7 @@ The order of the variables in the following table is the order used by the const
 | Variable's name | Type | Comment | Description |
 | --------------- | ---- | ------- | ----------- |
 | **preferredRadius** | float | **Required.** |  **Must be bigger than 1.** The radius that defines the preferred size of the widget (under certain conditions it could adopt another size). |
-| innerRadiusPercent | float | Optional. |  **Defaults at 0.** If provided, the [`sliceColor`](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#style) will only fill the region defined between the radius and its percentage value coming from this. For example, having a `preferredRadius` of `80` and an `innerRadiusPercent` of `0.5` will mean that the inner-radius will stand at 40 pixels from the center of the widget. A hole will be left into the middle of the widget, like a doughnut, and if a [`background`](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#style) or a [`backgroundColor`](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#style) was provided, it will be visible in the middle. Actors inserted into the widget are by default placed in the middle between the inner-radius and the radius. |
+| innerRadiusPercent | float | Optional. |  **Defaults at 0.** If provided, the [`sliceColor`](#style) will only fill the region defined between the radius and its percentage value coming from this. For example, having a `preferredRadius` of `80` and an `innerRadiusPercent` of `0.5` will mean that the inner-radius will stand at 40 pixels from the center of the widget. A hole will be left into the middle of the widget, like a doughnut, and if a [`background`](#style) or a [`backgroundColor`](#style) was provided, it will be visible in the middle. Actors inserted into the widget are by default placed in the middle between the inner-radius and the radius. |
 | startDegreesOffset | float | Optional. | **Defaults at 0.** Considers that angles start at 0 along the x-axis and increment up to 360 in a counter-clockwise fashion. Defines how far from that origin the `totalDegreesDrawn` will be drawn. For example, if `startDegreesOffset = 90` and `totalDegreesDrawn = 180`, you would obtain the left half of a circle. All the children would be spread within that half-circle evenly. |
 | totalDegreesDrawn | float | Optional. | **Defaults at 360.** Determines the total amount of degrees into which the contained Actors will be spread. For example, if `startDegreesOffset = 0` and `totalDegreesDrawn = 180`, you would obtain the top half of a circle. |
 
@@ -171,14 +172,14 @@ If you decide not to use [the (default) ``PieMenuClickListener``](#default-click
 
 
 #### Default behavior
-| Flag                         | Default value        | Setter                          |
-| ---------------------------- | -------------------- | ------------------------------- |
-| [Hit through inner-radius](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#hit-through-inner-radius)     | true                 | ``setInfiniteSelectionRange``   |
-| [Infinite selection range](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#infinite-selection-range)     | false                | ``setInfiniteSelectionRange``   |
-| [Middle cancel](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#middle-cancel)                | false                | ``setMiddleCancel``             |
-| [Default index](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#default-index)                | -1                   | ``setDefaultIndex``             |
-| [Selection button](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#selection-button)             | Input.Buttons.LEFT   | ``setSelectionButton``          |
-| [Pie Menu Listener](https://github.com/payne911/PieMenu/wiki/Customizing-the-widget#pie-menu-listener)            | PieMenuClickListener | ``setPieMenuListener``          |
+| Flag                         | Default value        | Setter                          | Comment     |
+| ---------------------------- | -------------------- | ------------------------------- | ----------- |
+| [Hit through inner-radius](#hit-through-inner-radius)     | true                 | ``setHitThroughInnerRadius``   | The only flag which also applies to a `PieWidget`. |
+| [Infinite selection range](#infinite-selection-range)     | false                | ``setInfiniteSelectionRange``   | Extend the selection beyond the pies.      |
+| [Middle cancel](#middle-cancel)                | false                | ``setMiddleCancel``             | Only applies when [`infinite selection range`](#infinite-selection-range) is set.   |
+| [Default index](#default-index)                | -1                   | ``setDefaultIndex``             | Any negative value is equivalent to `PieMenu.NO_SELECTION`. |
+| [Selection button](#selection-button)             | Input.Buttons.LEFT   | ``setSelectionButton``          | Change which mouse-button is used to interact with the `PieMenu`. |
+| [Pie Menu Listener](#pie-menu-listener)            | PieMenuClickListener | ``setPieMenuListener``          | For the experts and control freaks! |
 
 To summarize: the default values make it so that the user will only be able to interact with a standard ``PieMenu`` using a left-click button of the mouse (or a simple touch of the finger on a mobile phone) within the boundaries of the sectors defined by [the radii](#main-attributes). The `middleCancel` flag only applies when the `infiniteRange` is activated.
 
