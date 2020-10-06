@@ -33,20 +33,3 @@ Then add the following line in your `html` module's ``GdxDefinition.gwt.xml``:
     <inherits name="PieMenu"/>  <!-- add this line -->
 </module>
 ```
-
-### GwtLauncher
-Enabling ``antialiasing`` might be a good idea:
-
-```java
-public class GwtLauncher extends GwtApplication {
-	@Override
-	public GwtApplicationConfiguration getConfig () {
-		GwtApplicationConfiguration config = new GwtApplicationConfiguration(/*whatever*/);
-		config.antialiasing = true; // "sharper" rendering (through a "blur" of edges)
-		return config;
-	}
-```
-
-Here is an image for comparison (assuming you hadn't enabled antialiasing in the first place):
-
-![antialiasing_gwt](https://raw.githubusercontent.com/payne911/PieMenu/master/media/antialiasing_gwt.png)
