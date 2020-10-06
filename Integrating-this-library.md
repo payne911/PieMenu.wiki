@@ -1,8 +1,15 @@
 To include PieMenu into your applications, you can follow these easy steps.
 
+### Quick-links
+* [Main](#main-integration)
+* [GWT](#gwt-integration)
+* [Android](#android-integration)
+
+---
+
 
 ## Main integration
-To use this in your gradle project, add the version number and jitpack repository information to your root `build.gradle` file:
+To integrate this project in your own gradle project, add the version number and jitpack repository information to your root `build.gradle` file:
 
 ```groovy
 allprojects {
@@ -36,7 +43,7 @@ See the [jitpack website](https://jitpack.io/#payne911/PieMenu) for more info.
 
 
 ## GWT integration
-In your root ``build.gradle``, make the following additions:
+Since this project uses [ShapeDrawer](https://github.com/earlygrey/shapedrawer) internally (for efficiency reasons), you need to tweak your root ``build.gradle`` by adding:
 
 ```groovy
 allprojects {
