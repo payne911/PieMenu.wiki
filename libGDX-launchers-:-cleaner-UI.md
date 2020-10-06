@@ -26,7 +26,7 @@ public class DesktopLauncher {
 		LwjglApplicationConfiguration config = new LwjglApplicationConfiguration();
 		config.samples = 4;  // "smoother" rendering (through a "blur" of edges)
 		// your other configs
-		new LwjglApplication(/* your core ApplicationListener should already be in here */, config);
+		new LwjglApplication(/*core ApplicationListener should already be here*/, config);
 	}
 }
 ```
