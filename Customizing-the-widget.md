@@ -207,7 +207,7 @@ Only applies for the case where you have activated the [`infiniteSelectionRange`
 #### Default index
 The index that is used as a fallback value whenever a processed user-input does not map to a [valid child index value](#indices).
 
-This value can be negative, if you want nothing to be the default (which is already the default behavior).
+This value can be negative (such as `PieMenu.NO_SELECTION`), if you want nothing to be the default (which is already the default behavior).
 
 Using its setter (``setDefaultIndex``) will trigger [the ``Listener`` associated with the selection-change](#change-listener), but only if the [``selectedIndex``](#indices) was not a valid index.
 
@@ -373,13 +373,13 @@ A ``PieMenu`` generally contains a few ``Actor``s. Those are positioned in a cir
 
 Moving counter-clockwise, starting from the ``startDegreesOffset``, the index of each child (i.e. an ``Actor`` whose parent is the widget) increments, starting from ``0``.
 
-| Index name       | Default value    | Setter                  | Triggering-setter  |
-| ---------------- | ---------------- | ----------------------- | ------------------ |
-| selectedIndex    | ``defaultIndex`` | ``setSelectedIndex``    | ``selectIndex``    |
-| highlightedIndex | ``defaultIndex`` | ``setHighlightedIndex`` | ``highlightIndex`` |
+| Index name       | Default value          | Setter                  | Triggering-setter  |
+| ---------------- | ---------------------- | ----------------------- | ------------------ |
+| selectedIndex    | `PieMenu.NO_SELECTION` | ``setSelectedIndex``    | ``selectIndex``    |
+| highlightedIndex | `PieMenu.NO_SELECTION` | ``setHighlightedIndex`` | ``highlightIndex`` |
 | hoveredIndex     | `PieMenu.NO_SELECTION` | ``setHoveredIndex``     | ``hoverIndex``     |
 
-Using the `Setter`s will not trigger any ``Listener``: if your goal is to trigger them, use the `Triggering-setter`s instead. The ``defaultIndex`` is a special variable: if you want to find out more, jump to [its own section](#default-index).
+Using the `Setter`s will not trigger any ``Listener``: if your goal is to trigger them, use the `Triggering-setter`s instead.
 
 Be aware that the selection of an item is generally preceded by a highlight of that item (even if the user didn't drag).
 
