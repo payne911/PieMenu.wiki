@@ -177,7 +177,7 @@ If you decide not to use [the (default) ``PieMenuClickListener``](#default-click
 | [Hit through inner-radius](#hit-through-inner-radius)     | true                 | ``setHitThroughInnerRadius``   | The only flag which also applies to a `PieWidget`. |
 | [Infinite selection range](#infinite-selection-range)     | false                | ``setInfiniteSelectionRange``   | Extend the selection beyond the pies.      |
 | [Middle cancel](#middle-cancel)                | false                | ``setMiddleCancel``             | Only applies when [`infinite selection range`](#infinite-selection-range) is set.   |
-| [Default index](#default-index)                | -1                   | ``setDefaultIndex``             | Any negative value is equivalent to `PieMenu.NO_SELECTION`. |
+| [Default index](#default-index)                | PieMenu.NO_SELECTION | ``setDefaultIndex``             | Any negative value is equivalent to `PieMenu.NO_SELECTION`. |
 | [Selection button](#selection-button)             | Input.Buttons.LEFT   | ``setSelectionButton``          | Change which mouse-button is used to interact with the `PieMenu`. |
 | [Pie Menu Listener](#pie-menu-listener)            | PieMenuClickListener | ``setPieMenuListener``          | For the experts and control freaks! |
 
@@ -309,7 +309,7 @@ public static class PieMenuListener extends ClickListener {
 
         /* Reset the hover only when the mouse exits the PieMenu. */
         if(toActor != pieMenu && (toActor == null || !(toActor.isDescendantOf(pieMenu))))
-            pieMenu.hoverIndex(-1);
+            pieMenu.hoverIndex(PieMenu.NO_SELECTION);
         super.exit(event, x, y, pointer, toActor);
     }
 }
@@ -377,7 +377,7 @@ Moving counter-clockwise, starting from the ``startDegreesOffset``, the index of
 | ---------------- | ---------------- | ----------------------- | ------------------ |
 | selectedIndex    | ``defaultIndex`` | ``setSelectedIndex``    | ``selectIndex``    |
 | highlightedIndex | ``defaultIndex`` | ``setHighlightedIndex`` | ``highlightIndex`` |
-| hoveredIndex     | -1               | ``setHoveredIndex``     | ``hoverIndex``     |
+| hoveredIndex     | `PieMenu.NO_SELECTION` | ``setHoveredIndex``     | ``hoverIndex``     |
 
 Using the `Setter`s will not trigger any ``Listener``: if your goal is to trigger them, use the `Triggering-setter`s instead. The ``defaultIndex`` is a special variable: if you want to find out more, jump to [its own section](#default-index).
 
